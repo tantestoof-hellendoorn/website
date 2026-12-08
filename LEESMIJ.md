@@ -47,7 +47,7 @@ Nieuwe foto omzetten (in de map website):
 2. **Eten**: er zijn nog geen foto's van gerechten (proeverij, Flammkuchen, lunch). Echte foto's, geen AI.
 3. **Catering**: fotoplek "Foto nodig: opgebouwd buffet of barbecue op locatie".
 4. **Openingstijden**: bevestigd door de eigenaar (8-12-2026).
-5. **Reserveren**: de Taurus-widget (zwevende knop) staat op de pagina. De oranje knoppen wijzen nog naar `reserveren/`; bij Taurus navragen of er een directe link is die het formulier meteen opent.
+5. **Reserveren**: de Taurus-widget (zwevende knop) staat op de pagina. De oranje knoppen laten de blauwe Taurus-knop oplichten met een tekstballon (js/nu.js deel 3); in die module boeken gasten ook de proeverij. Bij Taurus navragen of er een directe link is die het formulier meteen opent.
 6. **Subpagina's** (proeverij, menukaart, feesten, kinderfeestjes, catering, kerst, vacatures, privacy)
    bestaan nog niet.
 7. **Logo**: nog niet aangeleverd; nu staat de naam als tekst.

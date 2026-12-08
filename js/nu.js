@@ -93,3 +93,27 @@
   wanneer.textContent = a;
   wat.textContent = b;
 })();
+
+// 3. Oranje "Reserveer"-knoppen: de Taurus-module (blauwe knop rechtsonder) kan niet van buitenaf
+//    worden geopend. Daarom wijzen onze knoppen ernaar: de blauwe knop licht op met een tekstballon.
+//    Zonder Taurus-module (of zonder JavaScript) gaat de link gewoon naar de pagina reserveren/.
+(function () {
+  var ballon;
+  function wijs(e) {
+    var taurus = document.getElementById("iframeTaurus");
+    if (!taurus) return;                       // module niet geladen: normale link volgen
+    e.preventDefault();
+    if (!ballon) {
+      ballon = document.createElement("div");
+      ballon.className = "reserveer-ballon";
+      ballon.setAttribute("role", "status");
+      document.body.appendChild(ballon);
+    }
+    ballon.textContent = "Klik hier op Reserveer en kies je datum, aantal personen en tijd.";
+    ballon.classList.remove("zichtbaar"); void ballon.offsetWidth; ballon.classList.add("zichtbaar");
+    taurus.classList.remove("wijs"); void taurus.offsetWidth; taurus.classList.add("wijs");
+    clearTimeout(wijs.t);
+    wijs.t = setTimeout(function () { ballon.classList.remove("zichtbaar"); taurus.classList.remove("wijs"); }, 6000);
+  }
+  document.querySelectorAll('a[href="reserveren/"]').forEach(function (a) { a.addEventListener("click", wijs); });
+})();
