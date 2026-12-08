@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className = "js";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tante Stoof Hellendoorn – proeverij, lunch, spelen en feesten</title>
+<meta name="description" content="Restaurant Tante Stoof in Hellendoorn: onbeperkt proeven in het weekend vanaf 16:00, lunch en borrel, een buiten- en binnenspeeltuin, feesten, kinderfeestjes en catering.">
+<link rel="canonical" href="https://www.tantestoof.nl/"><!-- variant B van de homepage -->
+<meta name="theme-color" content="#2c1429">
+
+<!-- Open Graph: hoe de pagina eruitziet als iemand hem deelt op Facebook/WhatsApp -->
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Tante Stoof Hellendoorn">
+<meta property="og:description" content="Onbeperkt proeven in het weekend, lunch, borrel en spelen voor de kinderen: binnen én buiten.">
+<meta property="og:image" content="https://www.tantestoof.nl/beeld/web/deelbeeld.jpg">
+<meta property="og:locale" content="nl_NL">
+
+<link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="css/site.css">
+
+<!-- Gestructureerde gegevens voor Google (schema.org). Openingstijden bevestigd door de eigenaar op 8-12-2026. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://www.tantestoof.nl/#restaurant",
+  "name": "Tante Stoof",
+  "url": "https://www.tantestoof.nl/",
+  "telephone": "+31548681046",
+  "email": "info@tantestoof.nl",
+  "image": "https://www.tantestoof.nl/beeld/web/deelbeeld.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sanatoriumlaan 6",
+    "postalCode": "7447 PK",
+    "addressLocality": "Hellendoorn",
+    "addressCountry": "NL"
+  },
+  "servesCuisine": ["Nederlands", "Tapas", "Flammkuchen"],
+  "priceRange": "€€",
+  "acceptsReservations": true,
+  "hasMenu": [
+    {"@type": "Menu", "name": "Proeverijkaart", "url": "https://www.tantestoof.nl/proeverij/"},
+    {"@type": "Menu", "name": "Lunch- en borrelkaart", "url": "https://www.tantestoof.nl/menukaart/"}
+  ],
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification",
+     "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+     "opens": "10:00", "closes": "22:00"}
+  ],
+  "amenityFeature": [
+    {"@type": "LocationFeatureSpecification", "name": "Buitenspeeltuin", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Binnenspeeltuin", "value": true}
+  ],
+  "sameAs": ["https://nl-nl.facebook.com/tantestoof"]
+}
+</script>
+</head>
+<body>
+
+<header class="kop">
+  <div class="wrap">
+    <a class="logo" href="./">Tante Stoof<small>Hellendoorn</small></a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofdmenu">Menu</button>
+      <nav class="menu" id="hoofdmenu" aria-label="Hoofdmenu">
+        <ul>
+          <li><a href="#proeverij">Proeverij</a></li>
+          <li><a href="#lunch">Lunch &amp; borrel</a></li>
+          <li><a href="#spelen">Spelen</a></li>
+          <li><a href="#feesten">Feesten &amp; catering</a></li>
+          <li><a href="#bezoek">Contact</a></li>
+        </ul>
+        <a class="knop knop-gloed" href="reserveren/">Reserveren</a>
+      </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ DRIELUIK (variant B) ============
+     Drie ramen naast elkaar: wie voor de kinderen komt, ziet meteen "Spelen".
+     Elk raam linkt naar zijn blok verderop (later: naar de eigen pagina). -->
+<section class="drieluik" aria-labelledby="welkom">
+  <h1 id="welkom" class="sr-only">Tante Stoof in Hellendoorn: restaurant, speeltuin en bar</h1>
+
+  <article class="luik luik-restaurant">
+    <img src="beeld/web/tafels-sfeer-800.webp" srcset="beeld/web/tafels-sfeer-800.webp 800w, beeld/web/tafels-sfeer-1600.webp 1600w" sizes="(min-width: 760px) 40vw, 100vw" alt="" fetchpriority="high">
+    <div class="luik-tekst">
+      <h2><a class="luik-link" href="#proeverij">Restaurant</a></h2>
+      <p>Lunch, borrel en in het weekend onbeperkt proeven</p>
+      <ul class="luik-snel">
+        <li><a href="#proeverij">Proeverij</a></li>
+        <li><a href="#lunch">Lunchkaart</a></li>
+        <li><a href="reserveren/">Reserveren</a></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="luik luik-spelen">
+    <img src="beeld/web/binnenspeeltuin-800.webp" srcset="beeld/web/binnenspeeltuin-800.webp 800w, beeld/web/binnenspeeltuin-1600.webp 1600w" sizes="(min-width: 760px) 40vw, 100vw" alt="">
+    <div class="luik-tekst">
+      <h2><a class="luik-link" href="#spelen">Spelen</a></h2>
+      <p>Binnen- en buitenspeeltuin, ook als het regent</p>
+      <ul class="luik-snel">
+        <li><a href="#spelen">Binnenspeeltuin</a></li>
+        <li><a href="#spelen">Buitenspeeltuin</a></li>
+        <li><a href="#feesten">Kinderfeestjes</a></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="luik luik-bar">
+    <img src="beeld/web/tap-800.webp" srcset="beeld/web/tap-800.webp 800w, beeld/web/tap-1600.webp 1600w" sizes="(min-width: 760px) 40vw, 100vw" alt="">
+    <div class="luik-tekst">
+      <h2><a class="luik-link" href="#feesten">Bar en feesten</a></h2>
+      <p>Borrelen, feesten, partijen en catering</p>
+      <ul class="luik-snel">
+        <li><a href="#feesten">Feesten en partijen</a></li>
+        <li><a href="#feesten">Catering</a></li>
+        <li><a href="#lunch">Borrelkaart</a></li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<!-- Wat is er nu? Wordt door js/nu.js ingevuld op basis van dag en tijd. Zonder JavaScript staat hier de algemene tekst. -->
+<aside class="nu" aria-live="polite">
+  <div class="wrap">
+    <span class="nu-wanneer" data-nu-wanneer>Elke dag open</span>
+    <span class="nu-wat" data-nu-wat>Van 10:00 tot 22:00, in het weekend vanaf 16:00 onbeperkt proeven</span>
+    <a href="tel:+31548681046">Bel 0548-681046</a>
+  </div>
+</aside>
+
+<!-- ============ PROEVERIJ ============ -->
+<section class="sectie proeverij" id="proeverij">
+  <div class="wrap proeverij-raster">
+    <div class="collage">
+      <img src="beeld/web/tafels-sfeer-800.webp" srcset="beeld/web/tafels-sfeer-800.webp 800w, beeld/web/tafels-sfeer-1600.webp 1600w" sizes="(min-width: 860px) 25vw, 50vw" width="800" height="1200" loading="lazy" alt="Gedekte tafels met lampjes tussen de bomen">
+      <img src="beeld/web/haard-800.webp" sizes="(min-width: 860px) 20vw, 50vw" width="800" height="1200" loading="lazy" alt="Houtvuur in de haard">
+      <img src="beeld/web/tap-800.webp" sizes="(min-width: 860px) 20vw, 50vw" width="800" height="1200" loading="lazy" alt="De koperen biertap aan de bar">
+    </div>
+
+    <div>
+      <h2>Onbeperkt proeven in het weekend</h2>
+      <p class="sectie-intro">Vrijdag, zaterdag en zondag vanaf 16:00. Je kiest steeds een paar gerechten van de kaart en elke 20 minuten bestel je een nieuwe ronde. Zo lang je wilt.</p>
+
+      <ul class="feiten">
+        <li><strong>€ 49,50</strong><span>per volwassene</span></li>
+        <li><strong>€ 3,–</strong><span>per levensjaar voor kinderen van 3 tot 11</span></li>
+        <li><strong>elke 20 min</strong><span>een nieuwe ronde</span></li>
+      </ul>
+
+      <h3>Een greep uit de kaart</h3>
+      <ul class="gerechten">
+        <li>Bief tataki</li>
+        <li>Steak tartaar met brioche</li>
+        <li>Stoofvleespannetje</li>
+        <li>Huisgerookte spareribs</li>
+        <li>Rib-eye met kruidenboter</li>
+        <li>Scampi's pil pil</li>
+        <li>Zalm op de huid met hollandaise</li>
+        <li>Bieterbal met geitenkaas (vega)</li>
+        <li>Poffertjes en mini frikandellen voor de kids</li>
+        <li>Crème brûlée, zelf afbranden</li>
+      </ul>
+      <p>Drankjes zijn niet inbegrepen. Bestellen kan tot 21:30 op vrijdag en zaterdag en tot 20:30 op zondag; nagerechten tot een half uur later.</p>
+      <div class="hero-knoppen">
+        <a class="knop knop-gloed" href="reserveren/">Reserveer voor de proeverij</a>
+        <a class="knop knop-rand" href="proeverij/">Hele proeverijkaart</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPELEN ============ -->
+<section class="sectie spelen" id="spelen">
+  <div class="wrap">
+    <h2>Zij spelen, jij zit</h2>
+    <p class="sectie-intro">Vanaf je tafel heb je zicht op de speeltuin. En sinds 2026 is er ook een binnenspeeltuin, dus regen is geen reden meer om thuis te blijven.</p>
+
+    <div class="spelen-raster">
+      <article class="speelplek">
+        <img src="beeld/web/buitenspeeltuin-800.webp" srcset="beeld/web/buitenspeeltuin-800.webp 800w, beeld/web/buitenspeeltuin-1600.webp 1600w" sizes="(min-width: 760px) 34vw, 100vw" width="800" height="534" loading="lazy" alt="Het klimrek in de buitenspeeltuin, met het terras op de achtergrond">
+        <div class="speelplek-tekst">
+          <h3>Buitenspeeltuin</h3>
+          <p>Klimmen en glijden in het zand, met het terras ernaast.</p>
+        </div>
+      </article>
+      <article class="speelplek">
+        <img src="beeld/web/binnenspeeltuin-800.webp" srcset="beeld/web/binnenspeeltuin-800.webp 800w, beeld/web/binnenspeeltuin-1600.webp 1600w" sizes="(min-width: 760px) 34vw, 100vw" width="800" height="534" loading="lazy" alt="De klimtoestellen in de binnenspeeltuin">
+        <div class="speelplek-tekst">
+          <h3>Binnenspeeltuin <span class="nieuw">Nieuw</span></h3>
+          <p>Klimmen, glijden en voetballen op het pannaveld. Droog en warm, ook in de winter.</p>
+        </div>
+      </article>
+      <figure class="speelplek speelfilm">
+        <video muted loop playsinline preload="none" poster="beeld/web/speeltuin-clip-poster.webp" data-inbeeld aria-label="Filmpje: van de gele glijbaan en voetballen in de binnenspeeltuin">
+          <source src="beeld/web/speeltuin-clip.webm" type="video/webm">
+          <source src="beeld/web/speeltuin-clip.mp4" type="video/mp4">
+        </video>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LUNCH & BORREL ============ -->
+<section class="sectie" id="lunch">
+  <div class="wrap lunch-raster">
+    <div class="lunch-beeld">
+      <img src="beeld/web/terras-800.webp" srcset="beeld/web/terras-800.webp 800w, beeld/web/terras-1600.webp 1600w" sizes="(min-width: 860px) 50vw, 100vw" width="800" height="534" loading="lazy" alt="Het overdekte terras met parasols">
+      <img src="beeld/web/tante-muur-800.webp" sizes="(min-width: 860px) 30vw, 60vw" width="800" height="1200" loading="lazy" alt="Ronde tafel bij de muurschildering van Tante Stoof">
+      <img src="beeld/web/ronde-tafel-800.webp" sizes="(min-width: 860px) 20vw, 40vw" width="800" height="1200" loading="lazy" alt="Gedekte ronde tafel met lampje">
+      <!-- Foto nodig: Flammkuchen of een broodje van de lunchkaart (echte foto, geen AI) -->
+    </div>
+
+    <div>
+      <h2>Lunch en borrel</h2>
+      <p class="sectie-intro">Ruime broodjes op molenaarsbrood, salades en onze Flammkuchen. Daarna schuif je zo door naar de borrel.</p>
+
+      <dl class="tijden">
+        <dt>Lunch</dt><dd>12:00 – 14:00, zondag vanaf 11:00</dd>
+        <dt>Borrel</dt><dd>14:00 – 16:00</dd>
+      </dl>
+
+      <ul class="kaart">
+        <li><span>Flammkuchen klassiek, met spek en ui</span><span>12,95</span></li>
+        <li><span>Molenaarsbrood met gerookte zalm</span><span>15,75</span></li>
+        <li><span>Tante's kipburger met friet</span><span>17,95</span></li>
+        <li><span>Caesarsalade met gerookte kip</span><span>13,95</span></li>
+        <li><span>Stoofplank voor 4 personen</span><span>29,95</span></li>
+        <li><span>Bitterballen (10) met mosterd</span><span>8,50</span></li>
+      </ul>
+      <a class="tekstlink" href="menukaart/">Bekijk de hele lunch- en borrelkaart</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEESTEN, KINDERFEESTJES, CATERING ============ -->
+<section class="sectie feest" id="feesten">
+  <div class="wrap">
+    <h2>Iets te vieren?</h2>
+    <p class="sectie-intro">Een verjaardag, een kinderfeestje of een bedrijfsuitje: bij ons in de zaak, of wij komen met het eten naar jou toe.</p>
+
+    <div class="feest-raster">
+      <article class="feest-blok">
+        <img src="beeld/web/lange-tafels-800.webp" width="800" height="534" loading="lazy" alt="Lange tafels onder de lichtreclame van Tante Stoof">
+        <div>
+          <h3>Feesten en partijen</h3>
+          <p>Buffet, barbecue of een feestarrangement aan de bar. We denken mee over de invulling.</p>
+          <a class="tekstlink" href="feesten-partijen/">Mogelijkheden voor feesten</a>
+        </div>
+      </article>
+      <article class="feest-blok">
+        <img src="beeld/web/glijbaan-800.webp" width="800" height="1066" loading="lazy" alt="De glijbaan in de binnenspeeltuin">
+        <div>
+          <h3>Kinderfeestjes</h3>
+          <p>Eten, spelen in de speeltuin en een feestje dat de ouders niet zelf hoeven op te ruimen.</p>
+          <a class="tekstlink" href="kinderfeestjes/">Kinderfeestje regelen</a>
+        </div>
+      </article>
+      <article class="feest-blok">
+        <div class="plek" style="--plek-kleur:#1f3d33"><span>opgebouwd buffet of barbecue op locatie</span></div>
+        <div>
+          <h3>Catering</h3>
+          <p>Buffetten, hapjes en barbecues bij jou thuis of op het werk. Vertel ons wat je zoekt, dan maken we een voorstel op maat.</p>
+          <a class="tekstlink" href="catering/">Catering aanvragen</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEZOEK ============ -->
+<section class="sectie bezoek" id="bezoek">
+  <div class="wrap">
+    <h2>Kom langs</h2>
+    <img class="gevel" src="beeld/web/gevel-1600.webp" srcset="beeld/web/gevel-800.webp 800w, beeld/web/gevel-1600.webp 1600w" sizes="(min-width: 1200px) 1100px, 100vw" width="1600" height="1068" loading="lazy" alt="De voorgevel van Tante Stoof met grote ramen">
+    <div class="bezoek-raster">
+      <div>
+        <h3>Adres</h3>
+        <address>
+          Tante Stoof<br>
+          Sanatoriumlaan 6<br>
+          7447 PK Hellendoorn
+        </address>
+        <p><a class="tekstlink" href="https://www.google.com/maps/search/?api=1&amp;query=Tante+Stoof+Sanatoriumlaan+6+Hellendoorn" rel="noopener">Route plannen</a></p>
+      </div>
+      <div>
+        <h3>Openingstijden</h3>
+        <dl class="openingstijden">
+          <dt>Ma – do</dt><dd>10:00 – 22:00, hoofdgerechten bestellen tot 20:00</dd>
+          <dt>Vr – zo</dt><dd>10:00 – 22:00</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>
+          <a class="tekstlink" href="tel:+31548681046">0548-681046</a><br>
+          <a class="tekstlink" href="mailto:info@tantestoof.nl">info@tantestoof.nl</a><br>
+          <a class="tekstlink" href="https://nl-nl.facebook.com/tantestoof" rel="noopener">Facebook</a>
+        </p>
+        <a class="knop knop-gloed" href="reserveren/">Reserveer een tafel</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="voet">
+  <div class="wrap">
+    <span>© Tante Stoof, Hellendoorn</span>
+    <ul>
+      <li><a href="vacatures/">Werken bij Tante Stoof</a></li>
+      <li><a href="kerst/">Kerst</a></li>
+      <li><a href="privacy/">Privacy</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/nu.js" defer></script>
+<!-- Reserveringsmodule van Taurus (kassaleverancier): zet rechtsonder de knop "Reserveer".
+     Zelfde code als op de oude site. Vragen over de module: Taurus, niet de website. -->
+<script id="TaurusWidget" bedrijf="ad6c1b6f3e5f450e90fda99279ffdf70" src="https://reserveereenvoudig.nl/widget.js" async></script>
+</body>
+</html>

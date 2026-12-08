@@ -253,3 +253,63 @@ p { margin: 0 0 1em; max-width: 36rem; }
 .voet { background: var(--heide-diep); color: #e5d6e2; padding: 3rem 0 6rem; font-size: .95rem; } /* ruimte onderaan voor de zwevende Taurus-knop */
 .voet .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; }
 .voet ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; }
+
+/* ---------- Drieluik (variant B van de homepage) ----------
+   Drie ramen in een donker kozijn: restaurant, spelen, bar en feesten.
+   Desktop: naast elkaar, het raam waar je overheen gaat wordt breder.
+   Mobiel: onder elkaar, alle drie meteen in beeld. */
+.drieluik {
+  display: flex; gap: .45rem;
+  height: 100svh; min-height: 32rem;
+  padding: 4.8rem .45rem .45rem;          /* bovenaan ruimte voor logo en menu */
+  background: var(--heide-diep);
+}
+.luik {
+  position: relative; flex: 1 1 0; overflow: hidden;
+  display: flex; align-items: flex-end;
+  border-radius: .6rem; color: #fff;
+  transition: flex-grow .5s ease;
+}
+.luik img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s ease; }
+.luik::before { /* donkere waas onderaan voor leesbare tekst */
+  content: ""; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(to top, rgba(44,20,41,.92) 0%, rgba(44,20,41,.45) 40%, rgba(44,20,41,0) 70%);
+}
+.luik-tekst { position: relative; z-index: 2; padding: clamp(1rem, 2.5vw, 2rem); width: 100%; }
+.luik h2 { font-size: clamp(2rem, 4vw, 3.4rem); margin-bottom: .2em; }
+.luik h2::after { /* kleurstreep: dezelfde kleur als het blok verderop */
+  content: ""; display: block; width: 3rem; height: 4px; margin-top: .35em; border-radius: 2px; background: var(--streep);
+}
+.luik-restaurant { --streep: #c98bbd; }
+.luik-spelen { --streep: #6fd3a5; }
+.luik-bar { --streep: var(--gloed); }
+.luik p { margin: 0 0 .9rem; font-size: 1.05rem; color: #f1e8ef; }
+.luik-link { text-decoration: none; }
+.luik-link::after { content: ""; position: absolute; inset: 0; z-index: 1; } /* hele raam klikbaar */
+.luik-link:focus-visible { outline: none; }
+.luik:focus-within { outline: 3px solid var(--gloed); outline-offset: -3px; }
+.luik-snel { position: relative; z-index: 3; list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.luik-snel a {
+  display: inline-block; padding: .4em .85em; border-radius: 999px;
+  border: 1.5px solid rgba(255,255,255,.7); text-decoration: none; font-weight: 600; font-size: .9rem;
+}
+.luik-snel a:hover { background: #fff; color: var(--heide-diep); }
+
+@media (hover: hover) and (min-width: 760px) {
+  .luik:hover, .luik:focus-within { flex-grow: 1.7; }
+  .luik:hover img { transform: scale(1.04); }
+}
+@media (prefers-reduced-motion: reduce) { .luik, .luik img { transition: none; } }
+
+@media (max-width: 759px) {
+  .drieluik { flex-direction: column; padding-top: 4.3rem; padding-bottom: 4.6rem; } /* onderaan plek voor de Taurus-knop */
+  .luik h2 { font-size: 1.9rem; }
+  .luik p { margin-bottom: 0; font-size: .95rem; padding-right: 2rem; }
+  .luik-snel { display: none; }            /* op mobiel is het hele raam de knop */
+  .luik-tekst { display: flex; flex-direction: column; justify-content: flex-end; }
+  .luik h2::after { display: none; }
+  .luik-tekst::after { /* pijltje dat laat zien dat je kunt tikken */
+    content: ""; position: absolute; right: 1.1rem; bottom: 1.2rem; width: .7rem; height: .7rem;
+    border-top: 2.5px solid #fff; border-right: 2.5px solid #fff; transform: rotate(45deg);
+  }
+}
