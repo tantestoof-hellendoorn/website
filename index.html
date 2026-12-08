@@ -13,10 +13,11 @@
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="Tante Stoof Hellendoorn">
 <meta property="og:description" content="Onbeperkt proeven in het weekend, lunch, borrel en spelen voor de kinderen: binnen én buiten.">
-<meta property="og:image" content="https://www.tantestoof.nl/beeld/hero-tijdelijk-poster.jpg"><!-- TIJDELIJK: vervangen door echte foto -->
+<meta property="og:image" content="https://www.tantestoof.nl/beeld/web/deelbeeld.jpg">
 <meta property="og:locale" content="nl_NL">
 
 <link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="beeld/web/interieur-bomen-1600.webp" imagesrcset="beeld/web/interieur-bomen-800.webp 800w, beeld/web/interieur-bomen-1600.webp 1600w" imagesizes="100vw">
 <link rel="stylesheet" href="css/site.css">
 
 <!-- Gestructureerde gegevens voor Google (schema.org). Openingstijden nog laten nakijken! -->
@@ -29,7 +30,7 @@
   "url": "https://www.tantestoof.nl/",
   "telephone": "+31548681046",
   "email": "info@tantestoof.nl",
-  "image": "https://www.tantestoof.nl/beeld/hero-tijdelijk-poster.jpg",
+  "image": "https://www.tantestoof.nl/beeld/web/deelbeeld.jpg",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Sanatoriumlaan 6",
@@ -79,16 +80,16 @@
 <main>
 
 <!-- ============ HERO ============
-     Bewegend beeld: 10-20 sec, zonder geluid, herhalend.
-     Echte video erin zetten: zie LEESMIJ.md (bestandsnamen hero.mp4 / hero.webm / hero-poster.jpg). -->
+     Nu: foto die langzaam inzoomt. Zodra er een liggende sfeerfilm is (10-20 sec, zonder geluid):
+     gereedschap\video-maken.ps1 draaien en dit blok aanzetten (zie LEESMIJ.md):
+     <video class="hero-video" autoplay muted loop playsinline preload="none" poster="beeld/hero-poster.jpg" aria-hidden="true" data-hero>
+       <source src="beeld/hero.webm" type="video/webm">
+       <source src="beeld/hero.mp4" type="video/mp4">
+     </video> -->
 <section class="hero" aria-label="Welkom">
-  <img class="hero-poster" src="beeld/hero-tijdelijk-poster.jpg" alt="" fetchpriority="high">
-  <video class="hero-video" autoplay muted loop playsinline preload="none"
-         poster="beeld/hero-tijdelijk-poster.jpg" aria-hidden="true" data-hero>
-    <source src="beeld/hero-tijdelijk.webm" type="video/webm">
-    <source src="beeld/hero-tijdelijk.mp4" type="video/mp4">
-  </video>
-  <p class="tijdelijk-label">Tijdelijke video. Hier komt een sfeerfilm van 10-20 sec uit de zaak.</p>
+  <img class="hero-poster zoom" src="beeld/web/interieur-bomen-1600.webp"
+       srcset="beeld/web/interieur-bomen-800.webp 800w, beeld/web/interieur-bomen-1600.webp 1600w" sizes="100vw"
+       alt="Het restaurant van Tante Stoof met bomen, ronde tafels en de houten deegrollers aan het plafond" fetchpriority="high">
 
   <div class="wrap hero-inhoud">
     <h1>Aan tafel bij Tante</h1>
@@ -113,9 +114,9 @@
 <section class="sectie proeverij" id="proeverij">
   <div class="wrap proeverij-raster">
     <div class="collage">
-      <div class="plek" style="--plek-kleur:#6b3562"><span>tafel vol proeverij-gerechten van bovenaf, meerdere handen die pakken</span></div>
-      <div class="plek" style="--plek-kleur:#7a3b6e"><span>close-up: bord rib-eye of zalm op de huid</span></div>
-      <div class="plek" style="--plek-kleur:#5a2b52"><span>crème brûlée wordt aan tafel afgebrand</span></div>
+      <img src="beeld/web/tafels-sfeer-800.webp" srcset="beeld/web/tafels-sfeer-800.webp 800w, beeld/web/tafels-sfeer-1600.webp 1600w" sizes="(min-width: 860px) 25vw, 50vw" width="800" height="1200" loading="lazy" alt="Gedekte tafels met lampjes tussen de bomen">
+      <img src="beeld/web/haard-800.webp" sizes="(min-width: 860px) 20vw, 50vw" width="800" height="1200" loading="lazy" alt="Houtvuur in de haard">
+      <img src="beeld/web/tap-800.webp" sizes="(min-width: 860px) 20vw, 50vw" width="800" height="1200" loading="lazy" alt="De koperen biertap aan de bar">
     </div>
 
     <div>
@@ -158,19 +159,25 @@
 
     <div class="spelen-raster">
       <article class="speelplek">
-        <div class="plek" style="--plek-kleur:#2d5a4a"><span>kinderen in de buitenspeeltuin, ouders op het terras op de achtergrond</span></div>
+        <img src="beeld/web/buitenspeeltuin-800.webp" srcset="beeld/web/buitenspeeltuin-800.webp 800w, beeld/web/buitenspeeltuin-1600.webp 1600w" sizes="(min-width: 760px) 34vw, 100vw" width="800" height="534" loading="lazy" alt="Het klimrek in de buitenspeeltuin, met het terras op de achtergrond">
         <div class="speelplek-tekst">
           <h3>Buitenspeeltuin</h3>
-          <p>Klimmen, glijden en rennen naast het terras.</p>
+          <p>Klimmen en glijden in het zand, met het terras ernaast.</p>
         </div>
       </article>
       <article class="speelplek">
-        <div class="plek" style="--plek-kleur:#3a6b58"><span>de nieuwe binnenspeeltuin, liefst met kinderen in actie</span></div>
+        <img src="beeld/web/binnenspeeltuin-800.webp" srcset="beeld/web/binnenspeeltuin-800.webp 800w, beeld/web/binnenspeeltuin-1600.webp 1600w" sizes="(min-width: 760px) 34vw, 100vw" width="800" height="534" loading="lazy" alt="De klimtoestellen in de binnenspeeltuin">
         <div class="speelplek-tekst">
           <h3>Binnenspeeltuin <span class="nieuw">Nieuw</span></h3>
-          <p>Droog en warm spelen, ook in de winter.</p>
+          <p>Klimmen, glijden en voetballen op het pannaveld. Droog en warm, ook in de winter.</p>
         </div>
       </article>
+      <figure class="speelplek speelfilm">
+        <video muted loop playsinline preload="none" poster="beeld/web/speeltuin-clip-poster.webp" data-inbeeld aria-label="Filmpje: van de gele glijbaan en voetballen in de binnenspeeltuin">
+          <source src="beeld/web/speeltuin-clip.webm" type="video/webm">
+          <source src="beeld/web/speeltuin-clip.mp4" type="video/mp4">
+        </video>
+      </figure>
     </div>
   </div>
 </section>
@@ -179,9 +186,10 @@
 <section class="sectie" id="lunch">
   <div class="wrap lunch-raster">
     <div class="lunch-beeld">
-      <div class="plek" style="--plek-kleur:#8a4b2a"><span>Flammkuchen vers uit de oven, op een plank</span></div>
-      <div class="plek" style="--plek-kleur:#6b3562"><span>molenaarsbrood met carpaccio</span></div>
-      <div class="plek" style="--plek-kleur:#1f3d33"><span>Stoofplank met bitterballen en een biertje</span></div>
+      <img src="beeld/web/terras-800.webp" srcset="beeld/web/terras-800.webp 800w, beeld/web/terras-1600.webp 1600w" sizes="(min-width: 860px) 50vw, 100vw" width="800" height="534" loading="lazy" alt="Het overdekte terras met parasols">
+      <img src="beeld/web/tante-muur-800.webp" sizes="(min-width: 860px) 30vw, 60vw" width="800" height="1200" loading="lazy" alt="Ronde tafel bij de muurschildering van Tante Stoof">
+      <img src="beeld/web/ronde-tafel-800.webp" sizes="(min-width: 860px) 20vw, 40vw" width="800" height="1200" loading="lazy" alt="Gedekte ronde tafel met lampje">
+      <!-- Foto nodig: Flammkuchen of een broodje van de lunchkaart (echte foto, geen AI) -->
     </div>
 
     <div>
@@ -214,7 +222,7 @@
 
     <div class="feest-raster">
       <article class="feest-blok">
-        <div class="plek" style="--plek-kleur:#4a2545"><span>gezelschap aan een lange gedekte tafel</span></div>
+        <img src="beeld/web/lange-tafels-800.webp" width="800" height="534" loading="lazy" alt="Lange tafels onder de lichtreclame van Tante Stoof">
         <div>
           <h3>Feesten en partijen</h3>
           <p>Buffet, barbecue of een feestarrangement aan de bar. We denken mee over de invulling.</p>
@@ -222,7 +230,7 @@
         </div>
       </article>
       <article class="feest-blok">
-        <div class="plek" style="--plek-kleur:#c97a12"><span>kinderfeestje: taart, slingers, kinderen in de speeltuin</span></div>
+        <img src="beeld/web/glijbaan-800.webp" width="800" height="1066" loading="lazy" alt="De glijbaan in de binnenspeeltuin">
         <div>
           <h3>Kinderfeestjes</h3>
           <p>Eten, spelen in de speeltuin en een feestje dat de ouders niet zelf hoeven op te ruimen.</p>
@@ -245,6 +253,7 @@
 <section class="sectie bezoek" id="bezoek">
   <div class="wrap">
     <h2>Kom langs</h2>
+    <img class="gevel" src="beeld/web/gevel-1600.webp" srcset="beeld/web/gevel-800.webp 800w, beeld/web/gevel-1600.webp 1600w" sizes="(min-width: 1200px) 1100px, 100vw" width="1600" height="1068" loading="lazy" alt="De voorgevel van Tante Stoof met grote ramen">
     <div class="bezoek-raster">
       <div>
         <h3>Adres</h3>

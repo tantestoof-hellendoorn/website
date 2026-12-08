@@ -4,26 +4,43 @@ Losse HTML-pagina's zonder database of plugins. Wordt gebouwd en onderhouden doo
 
 ## Mappen
 
-- `index.html` – homepage
-- `css/site.css` – alle opmaak (kleuren en lettertypen bovenaan als variabelen)
-- `js/nu.js` – start de hero-video en vult de balk "Nu bij Tante" op basis van dag en tijd
-- `fonts/` – lettertypen Young Serif en Instrument Sans (zelf gehost, geen Google-verbinding)
-- `beeld/` – foto's en video
-- `gereedschap/video-maken.ps1` – zet een eigen filmpje om naar de hero-video
+- `index.html`: homepage
+- `css/site.css`: alle opmaak (kleuren en lettertypen bovenaan als variabelen)
+- `js/nu.js`: menuknop, filmpjes laden als ze in beeld komen, en de balk "Nu bij Tante" (dag en tijd)
+- `fonts/`: lettertypen Young Serif en Instrument Sans (zelf gehost, geen Google-verbinding)
+- `beeld/`: **originelen** van de eigenaar (foto's, filmpjes). Staan niet in git en gaan niet online.
+- `beeld/web/`: verkleinde versies die de site echt gebruikt (WebP, 800 en 1600 px breed)
+- `gereedschap/video-maken.ps1`: zet een eigen filmpje om naar de hero-video
 
-## Tijdelijk (nog vervangen voor livegang)
+## Gebruikte foto's (origineel → webversie)
 
-1. **Hero-video**: nu een tijdelijke kleurenfilm (`beeld/hero-tijdelijk.*`). Echte video:
-   `.\gereedschap\video-maken.ps1 -Bron "pad\naar\film.mp4" -Start 0 -Duur 15`
-   maakt `hero.mp4`, `hero.webm` en `hero-poster.jpg`. Vervang daarna in `index.html` overal
-   `hero-tijdelijk` door `hero` en haal de gele `tijdelijk-label` weg.
-2. **Foto's**: elke `<div class="plek">` met de tekst "Foto nodig: ..." is een fotoplek. De tekst
-   is meteen de shotlist voor de fotograaf. Vervangen door bijv.
-   `<img src="beeld/proeverij-tafel.jpg" alt="Tafel vol proeverijgerechten" loading="lazy" width="1200" height="900">`.
-   Lever foto's aan als JPG van minimaal 1600 px breed; Claude verkleint ze naar WebP/AVIF.
-   Geen AI-gegenereerde foto's van eten als definitief beeld.
-3. **Openingstijden**: overgenomen van de oude site, gele melding blijft staan tot ze bevestigd zijn
+| Plek | Origineel | Web |
+|---|---|---|
+| Hero (zoomt langzaam in) | Tante-Stoof-195.jpg | interieur-bomen |
+| Proeverij | Tante-Stoof-103 / -107 / -109 | tafels-sfeer, haard, tap |
+| Buitenspeeltuin | Tante-Stoof-260.jpg | buitenspeeltuin |
+| Binnenspeeltuin | Tante-Stoof-073.jpg | binnenspeeltuin |
+| Speeltuin-filmpje | Filmpje indoor speeltuin opening 9 mrt.mp4 (sec 16-26, zonder geluid) | speeltuin-clip |
+| Lunch en borrel | Tante-Stoof-216, 13-DSC02362, 7-DSC02346 | terras, tante-muur, ronde-tafel |
+| Feesten | Tante-Stoof-083.jpg | lange-tafels |
+| Kinderfeestjes | Glijbaan indoor speeltuin.jpg | glijbaan |
+| Kom langs | Tante-Stoof-215.jpg | gevel |
+| Delen op social media | Tante-Stoof-195.jpg | deelbeeld.jpg |
+
+Nieuwe foto omzetten (in de map website):
+`ffmpeg -i beeld\FOTO.jpg -vf "scale='min(1600,iw)':-2" -c:v libwebp -quality 72 beeld\web\naam-1600.webp`
+(en hetzelfde met 800).
+
+## Nog te doen
+
+1. **Hero-video**: er is nog geen liggende sfeerfilm. Nu zoomt een foto langzaam in. Met een film van
+   10-20 sec: `.\gereedschap\video-maken.ps1 -Bron "beeld\film.mp4" -Start 0 -Duur 15` en daarna
+   het uitgecommentarieerde `<video>`-blok in de hero aanzetten.
+2. **Eten**: er zijn nog geen foto's van gerechten (proeverij, Flammkuchen, lunch). Echte foto's, geen AI.
+3. **Catering**: fotoplek "Foto nodig: opgebouwd buffet of barbecue op locatie".
+4. **Openingstijden**: overgenomen van de oude site, gele melding blijft tot ze bevestigd zijn
    (ook in de schema.org-gegevens in de `<head>`).
-4. **Reserveren**: knoppen wijzen naar `reserveren/`. Welk systeem erachter komt, is nog niet bepaald.
-5. **Subpagina's** (proeverij, menukaart, feesten, kinderfeestjes, catering, kerst, vacatures, privacy)
+5. **Reserveren**: knoppen wijzen naar `reserveren/`. Welk systeem erachter komt, is nog niet bepaald.
+6. **Subpagina's** (proeverij, menukaart, feesten, kinderfeestjes, catering, kerst, vacatures, privacy)
    bestaan nog niet.
+7. **Logo**: nog niet aangeleverd; nu staat de naam als tekst.

@@ -1,0 +1,4 @@
+# Originele foto's en filmpjes (groot, honderden MB) blijven alleen op deze pc.
+# Alleen de verkleinde webversies in beeld/web/ horen bij de website.
+beeld/*
+!beeld/web/

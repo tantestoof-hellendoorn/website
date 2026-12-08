@@ -30,6 +30,24 @@
   if (p && p.catch) p.catch(function () { /* autoplay geweigerd: poster blijft zichtbaar */ });
 })();
 
+// 1b. Filmpjes verderop pas laden en afspelen als ze in beeld komen (scheelt data op mobiel)
+(function () {
+  var films = document.querySelectorAll("video[data-inbeeld]");
+  var rustig = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!films.length || rustig || !("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function (items) {
+    items.forEach(function (i) {
+      var v = i.target;
+      if (i.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else v.pause();
+    });
+  }, { threshold: 0.4 });
+  films.forEach(function (v) {
+    io.observe(v);
+    v.addEventListener("click", function () { v.paused ? v.play() : v.pause(); }); // tik = pauze/verder
+  });
+})();
+
 // 2. "Nu bij Tante": toont wat er op dit moment te doen is (Nederlandse tijd).
 //    Tijden komen van de kaarten; pas ze hier aan als ze veranderen.
 (function () {
