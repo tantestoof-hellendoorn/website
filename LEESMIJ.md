@@ -21,7 +21,7 @@ Losse HTML-pagina's zonder database of plugins. Wordt gebouwd en onderhouden doo
 | Proeverij | Tante-Stoof-103 / -107 / -109 | tafels-sfeer, haard, tap |
 | Buitenspeeltuin | Tante-Stoof-260.jpg | buitenspeeltuin |
 | Binnenspeeltuin | Tante-Stoof-073.jpg | binnenspeeltuin |
-| Speeltuin-filmpje | Filmpje indoor speeltuin opening 9 mrt.mp4 (sec 16-26, zonder geluid) | speeltuin-clip |
+| Speeltuin-filmpje | Filmpje indoor speeltuin opening 9 mrt.mp4 (sec 13,5-21 en 27,8-34,5 aan elkaar, zonder geluid; stuk waar Joyce stilstaat bij de pannakooi eruit) | speeltuin-clip |
 | Lunch en borrel | Tante-Stoof-216, 13-DSC02362, 7-DSC02346 | terras, tante-muur, ronde-tafel |
 | Feesten (beide varianten) | bar/…-0317.JPG (Mike Rikken, 2022) | bar-tap |
 | Drieluik "Bar en feesten" | bar/…-0313.JPG (Mike Rikken, 2022) | bar-feestzaal |
