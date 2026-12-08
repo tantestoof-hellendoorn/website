@@ -25,6 +25,8 @@ Losse HTML-pagina's zonder database of plugins. Wordt gebouwd en onderhouden doo
 | Feesten (beide varianten) | bar/…-0317.JPG (Mike Rikken, 2022) | bar-tap |
 | Drieluik "Bar en feesten" | bar/…-0313.JPG (Mike Rikken, 2022) | bar-feestzaal |
 | Nog niet gebruikt | bar/…-0325.JPG (statafels, neon) | bar-statafels |
+
+Gebruiksrecht foto's Mike Rikken (map beeld/bar): Tante Stoof mag ze op de eigen site gebruiken (bevestigd door de eigenaar, 8-12-2026).
 | Kinderfeestjes | Glijbaan indoor speeltuin.jpg | glijbaan |
 | Kom langs | Tante-Stoof-215.jpg | gevel |
 | Delen op social media | Tante-Stoof-195.jpg | deelbeeld.jpg |
