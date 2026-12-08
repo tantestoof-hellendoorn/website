@@ -6,7 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tante Stoof Hellendoorn – proeverij, lunch, spelen en feesten</title>
 <meta name="description" content="Restaurant Tante Stoof in Hellendoorn: onbeperkt proeven in het weekend vanaf 16:00, lunch en borrel, een buiten- en binnenspeeltuin, feesten, kinderfeestjes en catering.">
-<link rel="canonical" href="https://www.tantestoof.nl/"><!-- variant B van de homepage -->
+<link rel="canonical" href="https://www.tantestoof.nl/">
+<meta name="robots" content="noindex"><!-- oude variant A, alleen ter vergelijking; niet publiceren -->
 <meta name="theme-color" content="#2c1429">
 
 <!-- Open Graph: hoe de pagina eruitziet als iemand hem deelt op Facebook/WhatsApp -->
@@ -17,7 +18,7 @@
 <meta property="og:locale" content="nl_NL">
 
 <link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
-
+<link rel="preload" as="image" href="beeld/web/interieur-bomen-1600.webp" imagesrcset="beeld/web/interieur-bomen-800.webp 800w, beeld/web/interieur-bomen-1600.webp 1600w" imagesizes="100vw">
 <link rel="stylesheet" href="css/site.css">
 
 <!-- Gestructureerde gegevens voor Google (schema.org). Openingstijden bevestigd door de eigenaar op 8-12-2026. -->
@@ -79,50 +80,26 @@
 
 <main>
 
-<!-- ============ DRIELUIK (variant B) ============
-     Drie ramen naast elkaar: wie voor de kinderen komt, ziet meteen "Spelen".
-     Elk raam linkt naar zijn blok verderop (later: naar de eigen pagina). -->
-<section class="drieluik" aria-labelledby="welkom">
-  <h1 id="welkom" class="sr-only">Tante Stoof in Hellendoorn: restaurant, speeltuin en bar</h1>
+<!-- ============ HERO ============
+     Nu: foto die langzaam inzoomt. Zodra er een liggende sfeerfilm is (10-20 sec, zonder geluid):
+     gereedschap\video-maken.ps1 draaien en dit blok aanzetten (zie LEESMIJ.md):
+     <video class="hero-video" autoplay muted loop playsinline preload="none" poster="beeld/hero-poster.jpg" aria-hidden="true" data-hero>
+       <source src="beeld/hero.webm" type="video/webm">
+       <source src="beeld/hero.mp4" type="video/mp4">
+     </video> -->
+<section class="hero" aria-label="Welkom">
+  <img class="hero-poster zoom" src="beeld/web/interieur-bomen-1600.webp"
+       srcset="beeld/web/interieur-bomen-800.webp 800w, beeld/web/interieur-bomen-1600.webp 1600w" sizes="100vw"
+       alt="Het restaurant van Tante Stoof met bomen, ronde tafels en de houten deegrollers aan het plafond" fetchpriority="high">
 
-  <article class="luik luik-restaurant">
-    <img src="beeld/web/tafels-sfeer-800.webp" srcset="beeld/web/tafels-sfeer-800.webp 800w, beeld/web/tafels-sfeer-1600.webp 1600w" sizes="(min-width: 760px) 40vw, 100vw" alt="" fetchpriority="high">
-    <div class="luik-tekst">
-      <h2><a class="luik-link" href="#proeverij">Restaurant</a></h2>
-      <p>Lunch, borrel en in het weekend onbeperkt proeven</p>
-      <ul class="luik-snel">
-        <li><a href="#proeverij">Proeverij</a></li>
-        <li><a href="#lunch">Lunchkaart</a></li>
-        <li><a href="reserveren/">Reserveren</a></li>
-      </ul>
+  <div class="wrap hero-inhoud">
+    <h1>Aan tafel bij Tante</h1>
+    <p class="hero-intro">Lunchen, borrelen en in het weekend onbeperkt proeven in Hellendoorn. De kinderen spelen ondertussen buiten, of binnen als het regent.</p>
+    <div class="hero-knoppen">
+      <a class="knop knop-gloed" href="reserveren/">Reserveer een tafel</a>
+      <a class="knop knop-rand" href="#proeverij">Bekijk de proeverij</a>
     </div>
-  </article>
-
-  <article class="luik luik-spelen">
-    <img src="beeld/web/binnenspeeltuin-800.webp" srcset="beeld/web/binnenspeeltuin-800.webp 800w, beeld/web/binnenspeeltuin-1600.webp 1600w" sizes="(min-width: 760px) 40vw, 100vw" alt="">
-    <div class="luik-tekst">
-      <h2><a class="luik-link" href="#spelen">Spelen</a></h2>
-      <p>Binnen- en buitenspeeltuin, ook als het regent</p>
-      <ul class="luik-snel">
-        <li><a href="#spelen">Binnenspeeltuin</a></li>
-        <li><a href="#spelen">Buitenspeeltuin</a></li>
-        <li><a href="#feesten">Kinderfeestjes</a></li>
-      </ul>
-    </div>
-  </article>
-
-  <article class="luik luik-bar">
-    <img src="beeld/web/bar-feestzaal-800.webp" srcset="beeld/web/bar-feestzaal-800.webp 800w, beeld/web/bar-feestzaal-1600.webp 1600w" sizes="(min-width: 760px) 40vw, 100vw" alt="">
-    <div class="luik-tekst">
-      <h2><a class="luik-link" href="#feesten">Bar en feesten</a></h2>
-      <p>Borrelen, feesten, partijen en catering</p>
-      <ul class="luik-snel">
-        <li><a href="#feesten">Feesten en partijen</a></li>
-        <li><a href="#feesten">Catering</a></li>
-        <li><a href="#lunch">Borrelkaart</a></li>
-      </ul>
-    </div>
-  </article>
+  </div>
 </section>
 
 <!-- Wat is er nu? Wordt door js/nu.js ingevuld op basis van dag en tijd. Zonder JavaScript staat hier de algemene tekst. -->

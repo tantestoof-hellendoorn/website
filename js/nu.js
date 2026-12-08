@@ -30,6 +30,21 @@
   if (p && p.catch) p.catch(function () { /* autoplay geweigerd: poster blijft zichtbaar */ });
 })();
 
+// 1a. Filmpjes in het drieluik: meteen starten (staan bovenaan), behalve bij "minder beweging" of databesparing.
+(function () {
+  var films = document.querySelectorAll("video[data-luik]");
+  if (!films.length) return;
+  var rustig = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var zuinig = navigator.connection && navigator.connection.saveData;
+  films.forEach(function (v) {
+    if (rustig || zuinig) { v.remove(); return; }       // de foto eronder blijft staan
+    v.addEventListener("playing", function () { v.classList.add("speelt"); });
+    v.preload = "auto";
+    var p = v.play();
+    if (p && p.catch) p.catch(function () { /* autoplay geweigerd: foto blijft zichtbaar */ });
+  });
+})();
+
 // 1b. Filmpjes verderop pas laden en afspelen als ze in beeld komen (scheelt data op mobiel)
 (function () {
   var films = document.querySelectorAll("video[data-inbeeld]");
