@@ -4,13 +4,14 @@ Losse HTML-pagina's zonder database of plugins. Wordt gebouwd en onderhouden doo
 
 ## Mappen
 
-- `index.html`: homepage
+- `index.html`: homepage (drieluik: Restaurant, Spelen, Bar en feesten; gekozen door de eigenaar 8-12-2026)
+- `variant-a.html`: eerdere versie met één grote foto, alleen ter vergelijking (noindex, niet publiceren)
 - `css/site.css`: alle opmaak (kleuren en lettertypen bovenaan als variabelen)
 - `js/nu.js`: menuknop, filmpjes laden als ze in beeld komen, en de balk "Nu bij Tante" (dag en tijd)
 - `fonts/`: lettertypen Young Serif en Instrument Sans (zelf gehost, geen Google-verbinding)
 - `beeld/`: **originelen** van de eigenaar (foto's, filmpjes). Staan niet in git en gaan niet online.
 - `beeld/web/`: verkleinde versies die de site echt gebruikt (WebP, 800 en 1600 px breed)
-- `gereedschap/video-maken.ps1`: zet een eigen filmpje om naar de hero-video
+- `gereedschap/video-maken.ps1`: zet een eigen filmpje om naar een lichte webversie voor een raam van het drieluik
 
 ## Gebruikte foto's (origineel → webversie)
 
@@ -37,9 +38,11 @@ Nieuwe foto omzetten (in de map website):
 
 ## Nog te doen
 
-1. **Hero-video**: er is nog geen liggende sfeerfilm. Nu zoomt een foto langzaam in. Met een film van
-   10-20 sec: `.\gereedschap\video-maken.ps1 -Bron "beeld\film.mp4" -Start 0 -Duur 15` en daarna
-   het uitgecommentarieerde `<video>`-blok in de hero aanzetten.
+1. **Filmpjes in het drieluik**: het raam Spelen speelt nu 10 sec van het speeltuinfilmpje (glijbaan).
+   Restaurant en Bar hebben nog een foto die langzaam inzoomt. Nieuwe film per raam:
+   `.\gereedschap\video-maken.ps1 -Bron "beeld\film.mp4" -Naam restaurant-film -Start 0 -Duur 8`
+   en dan de `<video class="luik-film">` in dat raam zetten (voorbeeld staat als commentaar in index.html).
+   Liggend filmen, onderwerp in het midden: het raam is op de computer hoog en smal, op mobiel breed en laag.
 2. **Eten**: er zijn nog geen foto's van gerechten (proeverij, Flammkuchen, lunch). Echte foto's, geen AI.
 3. **Catering**: fotoplek "Foto nodig: opgebouwd buffet of barbecue op locatie".
 4. **Openingstijden**: bevestigd door de eigenaar (8-12-2026).
