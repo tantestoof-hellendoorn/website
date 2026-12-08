@@ -38,9 +38,8 @@ Nieuwe foto omzetten (in de map website):
    het uitgecommentarieerde `<video>`-blok in de hero aanzetten.
 2. **Eten**: er zijn nog geen foto's van gerechten (proeverij, Flammkuchen, lunch). Echte foto's, geen AI.
 3. **Catering**: fotoplek "Foto nodig: opgebouwd buffet of barbecue op locatie".
-4. **Openingstijden**: overgenomen van de oude site, gele melding blijft tot ze bevestigd zijn
-   (ook in de schema.org-gegevens in de `<head>`).
-5. **Reserveren**: knoppen wijzen naar `reserveren/`. Welk systeem erachter komt, is nog niet bepaald.
+4. **Openingstijden**: bevestigd door de eigenaar (8-12-2026).
+5. **Reserveren**: de Taurus-widget (zwevende knop) staat op de pagina. De oranje knoppen wijzen nog naar `reserveren/`; bij Taurus navragen of er een directe link is die het formulier meteen opent.
 6. **Subpagina's** (proeverij, menukaart, feesten, kinderfeestjes, catering, kerst, vacatures, privacy)
    bestaan nog niet.
 7. **Logo**: nog niet aangeleverd; nu staat de naam als tekst.

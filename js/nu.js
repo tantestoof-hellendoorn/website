@@ -72,7 +72,7 @@
   else if (t < u(14)) { a = "Nu: lunch"; b = "Broodjes, salades en Flammkuchen tot 14:00"; }
   else if (t < u(16)) { a = "Nu: borrel"; b = weekend ? "Om 16:00 begint de proeverij" : "Bitterballen, nacho's en de Stoofplank"; }
   else if (weekend) { a = "Nu: proeverij"; b = "Onbeperkt proeven, € 49,50 per persoon. Reserveren aanbevolen"; }
-  else if (t < u(20)) { a = "We zijn open"; b = "De keuken is open tot 20:00"; }
+  else if (t < u(20)) { a = "We zijn open"; b = "Hoofdgerechten bestellen kan tot 20:00"; }
   else { a = "We zijn open"; b = "Tot 22:00 voor een drankje"; }
 
   wanneer.textContent = a;
