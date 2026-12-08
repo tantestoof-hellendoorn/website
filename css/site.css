@@ -81,11 +81,20 @@ p { margin: 0 0 1em; max-width: 36rem; }
 .tekstlink { font-weight: 600; text-underline-offset: .2em; text-decoration-thickness: 2px; }
 
 /* ---------- kop (header) ---------- */
+/* Menubalk blijft bovenaan staan. Bovenaan de pagina doorzichtig over de foto's;
+   na het scrollen (class .vast, gezet in nu.js) een smalle paarse balk.
+   Op mobiel schuift hij weg bij omlaag scrollen en komt terug bij omhoog scrollen (class .weg). */
 .kop {
-  position: absolute; inset: 0 0 auto 0; z-index: 10;
+  position: fixed; inset: 0 0 auto 0; z-index: 20;
   color: #fff;
+  transition: background-color .25s, box-shadow .25s, transform .3s ease;
 }
-.kop .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; padding-bottom: 1rem; }
+.kop .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; padding-bottom: 1rem; transition: padding .25s; }
+.kop.vast { background: var(--heide-diep); box-shadow: 0 2px 14px rgba(0,0,0,.25); }
+.kop.vast .wrap { padding-top: .55rem; padding-bottom: .55rem; }
+.kop.weg { transform: translateY(-100%); }
+@media (prefers-reduced-motion: reduce) { .kop, .kop .wrap { transition: none; } }
+.sectie, .nu { scroll-margin-top: 4.5rem; } /* koppen niet onder de balk laten vallen bij menukliks */
 .logo { font-family: var(--kop); font-size: 1.6rem; text-decoration: none; line-height: 1; }
 .logo small { display: block; font-family: var(--tekst); font-size: .72rem; letter-spacing: .02em; opacity: .85; margin-top: .25rem; }
 .menu { display: flex; align-items: center; gap: 1.5rem; }

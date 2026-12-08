@@ -17,6 +17,28 @@
   });
 })();
 
+// 0b. Vaste menubalk: paars na het scrollen; op mobiel weg bij omlaag, terug bij omhoog scrollen
+(function () {
+  var kop = document.querySelector(".kop");
+  if (!kop) return;
+  var mobiel = window.matchMedia("(max-width: 960px)");
+  var vorige = window.scrollY, bezig = false;
+  function bijwerken() {
+    var y = window.scrollY;
+    kop.classList.toggle("vast", y > 40);
+    var omlaag = y > vorige + 4, omhoog = y < vorige - 4;
+    if (!mobiel.matches || y < 200 || kop.classList.contains("open")) kop.classList.remove("weg");
+    else if (omlaag) kop.classList.add("weg");
+    else if (omhoog) kop.classList.remove("weg");
+    if (omlaag || omhoog) vorige = y;
+    bezig = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!bezig) { bezig = true; requestAnimationFrame(bijwerken); }
+  }, { passive: true });
+  bijwerken();
+})();
+
 // 1. Hero-video: alleen starten als de bezoeker geen "minder beweging" of "databesparing" heeft aanstaan.
 (function () {
   var video = document.querySelector("[data-hero]");
