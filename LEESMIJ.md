@@ -22,7 +22,9 @@ Losse HTML-pagina's zonder database of plugins. Wordt gebouwd en onderhouden doo
 | Binnenspeeltuin | Tante-Stoof-073.jpg | binnenspeeltuin |
 | Speeltuin-filmpje | Filmpje indoor speeltuin opening 9 mrt.mp4 (sec 16-26, zonder geluid) | speeltuin-clip |
 | Lunch en borrel | Tante-Stoof-216, 13-DSC02362, 7-DSC02346 | terras, tante-muur, ronde-tafel |
-| Feesten | Tante-Stoof-083.jpg | lange-tafels |
+| Feesten (beide varianten) | bar/…-0317.JPG (Mike Rikken, 2022) | bar-tap |
+| Drieluik "Bar en feesten" | bar/…-0313.JPG (Mike Rikken, 2022) | bar-feestzaal |
+| Nog niet gebruikt | bar/…-0325.JPG (statafels, neon) | bar-statafels |
 | Kinderfeestjes | Glijbaan indoor speeltuin.jpg | glijbaan |
 | Kom langs | Tante-Stoof-215.jpg | gevel |
 | Delen op social media | Tante-Stoof-195.jpg | deelbeeld.jpg |
