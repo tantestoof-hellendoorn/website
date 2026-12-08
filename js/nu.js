@@ -1,0 +1,62 @@
+// Tante Stoof – kleine scripts voor de homepage. De pagina werkt ook zonder dit bestand.
+
+// 0. Menuknop op mobiel
+(function () {
+  var knop = document.querySelector(".menu-knop");
+  var kop = document.querySelector(".kop");
+  if (!knop || !kop) return;
+  knop.addEventListener("click", function () {
+    var open = kop.classList.toggle("open");
+    knop.setAttribute("aria-expanded", open ? "true" : "false");
+    knop.textContent = open ? "Sluiten" : "Menu";
+  });
+  kop.querySelectorAll(".menu a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      kop.classList.remove("open"); knop.setAttribute("aria-expanded", "false"); knop.textContent = "Menu";
+    });
+  });
+})();
+
+// 1. Hero-video: alleen starten als de bezoeker geen "minder beweging" of "databesparing" heeft aanstaan.
+(function () {
+  var video = document.querySelector("[data-hero]");
+  if (!video) return;
+  var rustig = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var zuinig = navigator.connection && navigator.connection.saveData;
+  if (rustig || zuinig) { video.remove(); return; } // de poster-foto blijft staan
+  video.preload = "auto";
+  video.load();
+  var p = video.play();
+  if (p && p.catch) p.catch(function () { /* autoplay geweigerd: poster blijft zichtbaar */ });
+})();
+
+// 2. "Nu bij Tante": toont wat er op dit moment te doen is (Nederlandse tijd).
+//    Tijden komen van de kaarten; pas ze hier aan als ze veranderen.
+(function () {
+  var wanneer = document.querySelector("[data-nu-wanneer]");
+  var wat = document.querySelector("[data-nu-wat]");
+  if (!wanneer || !wat) return;
+
+  var delen = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Amsterdam", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  }).formatToParts(new Date());
+  var d = {}; delen.forEach(function (x) { d[x.type] = x.value; });
+  var dag = d.weekday;                          // Mon, Tue, ... Sun
+  var t = parseInt(d.hour, 10) * 60 + parseInt(d.minute, 10);
+  var weekend = dag === "Fri" || dag === "Sat" || dag === "Sun";
+  var zondag = dag === "Sun";
+  var u = function (h, m) { return h * 60 + (m || 0); };
+
+  var a, b;
+  if (t < u(10)) { a = "Nog even geduld"; b = "Vandaag zijn we open vanaf 10:00"; }
+  else if (t >= u(22)) { a = "We zijn dicht"; b = "Morgen weer open vanaf 10:00"; }
+  else if (t < u(zondag ? 11 : 12)) { a = "We zijn open"; b = "De lunch begint om " + (zondag ? "11:00" : "12:00"); }
+  else if (t < u(14)) { a = "Nu: lunch"; b = "Broodjes, salades en Flammkuchen tot 14:00"; }
+  else if (t < u(16)) { a = "Nu: borrel"; b = weekend ? "Om 16:00 begint de proeverij" : "Bitterballen, nacho's en de Stoofplank"; }
+  else if (weekend) { a = "Nu: proeverij"; b = "Onbeperkt proeven, € 49,50 per persoon. Reserveren aanbevolen"; }
+  else if (t < u(20)) { a = "We zijn open"; b = "De keuken is open tot 20:00"; }
+  else { a = "We zijn open"; b = "Tot 22:00 voor een drankje"; }
+
+  wanneer.textContent = a;
+  wat.textContent = b;
+})();
