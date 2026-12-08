@@ -39,7 +39,8 @@ Nieuwe foto omzetten (in de map website):
 ## Nog te doen
 
 1. **Filmpjes in het drieluik**: het raam Spelen speelt nu 10 sec van het speeltuinfilmpje (glijbaan).
-   Restaurant en Bar hebben nog een foto die langzaam inzoomt. Nieuwe film per raam:
+   Afspraak (8-12-2026): alleen het raam Spelen beweegt; Restaurant en Bar blijven een stilstaande foto.
+   Er komt een nieuw speeltuinfilmpje (liggend, kinderen in actie, toestemming ouders). Film omzetten:
    `.\gereedschap\video-maken.ps1 -Bron "beeld\film.mp4" -Naam restaurant-film -Start 0 -Duur 8`
    en dan de `<video class="luik-film">` in dat raam zetten (voorbeeld staat als commentaar in index.html).
    Liggend filmen, onderwerp in het midden: het raam is op de computer hoog en smal, op mobiel breed en laag.
