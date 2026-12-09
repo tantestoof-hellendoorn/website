@@ -137,5 +137,39 @@
     clearTimeout(wijs.t);
     wijs.t = setTimeout(function () { ballon.classList.remove("zichtbaar"); taurus.classList.remove("wijs"); }, 6000);
   }
-  document.querySelectorAll('a[href="reserveren/"]').forEach(function (a) { a.addEventListener("click", wijs); });
+  document.querySelectorAll('a[href$="reserveren/"]').forEach(function (a) { a.addEventListener("click", wijs); });
+})();
+
+// 4. Feestenpagina: "Dit wil ik aanvragen" vult het formulier alvast in.
+(function () {
+  var keuze = document.getElementById("kies-arrangement");
+  if (!keuze) return;
+  document.querySelectorAll("[data-kies]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      keuze.value = a.getAttribute("data-kies");
+      var groep = keuze.selectedOptions[0] && keuze.selectedOptions[0].parentNode.label;
+      var soort = keuze.form.elements["Soort"];
+      if (groep && soort && !soort.value) {
+        soort.value = groep === "Catering" ? "Catering thuis of op het werk"
+                    : groep === "Kinderfeestjes" ? "Kinderfeestje" : "Feest in de bar of het restaurant";
+      }
+    });
+  });
+})();
+
+// 5. Aanvraagformulier: opent een nette e-mail aan info@tantestoof.nl met alles ingevuld.
+//    Tijdelijk, tot er hosting is die een formulier zelf kan versturen.
+(function () {
+  var form = document.getElementById("aanvraag-formulier");
+  if (!form) return;
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var regels = [];
+    Array.prototype.forEach.call(form.elements, function (el) {
+      if (el.name && el.value) regels.push(el.name + ": " + el.value);
+    });
+    var onderwerp = "Aanvraag: " + (form.elements["Arrangement"].value || form.elements["Soort"].value);
+    window.location.href = "mailto:info@tantestoof.nl?subject=" + encodeURIComponent(onderwerp) +
+      "&body=" + encodeURIComponent(regels.join("\n"));
+  });
 })();

@@ -355,3 +355,90 @@ p { margin: 0 0 1em; max-width: 36rem; }
   background: var(--heide); color: #fff; transition: background-color .15s, color .15s;
 }
 .sociaal a:hover { background: var(--gloed); color: var(--heide-diep); }
+
+/* ---------- Subpagina's (menukaart, feesten) ---------- */
+.subpagina .kop { background: var(--heide-diep); }               /* geen foto achter het menu: meteen een gekleurde balk */
+.pagina-kop { background: var(--heide-diep); color: #fff; padding: 7.5rem 0 3rem; }
+.pagina-kop h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); margin-bottom: .3em; }
+.pagina-kop .sectie-intro { color: #e5d6e2; max-width: 40rem; }
+.pagina-kop .nakijken { color: var(--inkt); display: inline-block; }
+.kaart-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1.8rem 0 0; }
+.kaart-nav a {
+  display: inline-block; padding: .5em 1.05em; border: 2px solid rgba(255,255,255,.55); border-radius: 999px;
+  color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem;
+}
+.kaart-nav a:hover { background: #fff; color: var(--heide-diep); }
+.menu a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--gloed); text-decoration-thickness: 3px; text-underline-offset: .35em; }
+
+/* Kaarten */
+.kaart-sectie { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.kaart-licht { background: var(--heide-licht); }
+.kaart-kop { margin-bottom: 2rem; }
+.kaart-kop h2 { margin-bottom: .2em; }
+.kaart-wanneer { font-weight: 600; color: var(--heide); margin-bottom: .6rem; }
+.proeverij .kaart-wanneer { color: var(--gloed); }
+.kaart-groepen { display: grid; gap: 2.2rem 4rem; }
+@media (min-width: 860px) { .kaart-groepen { grid-template-columns: 1fr 1fr; align-items: start; } }
+.kaart-groep h3 { color: var(--heide); border-bottom: 2px solid var(--gloed); padding-bottom: .35rem; margin-bottom: .6rem; }
+.groep-noot { color: var(--grijs); font-size: .95rem; margin: 0 0 .6rem; }
+.proeverij .groep-noot { color: #e5d6e2; margin: 1.5rem 0; }
+.gerechten-lijst { list-style: none; margin: 0; padding: 0; }
+.gerechten-lijst li { padding: .6rem 0; border-bottom: 1px dashed #d8c9d5; }
+.gerecht-kop { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.gerecht-naam { font-weight: 600; }
+.gerecht-prijs { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--heide); font-weight: 600; }
+.gerechten-lijst p { margin: .15rem 0 0; color: var(--grijs); font-size: .95rem; padding-right: 4rem; }
+.vega {
+  display: inline-block; margin-left: .4rem; padding: .05rem .45rem; border-radius: 999px; vertical-align: .1em;
+  background: #e2efe7; color: var(--den); font-size: .72rem; font-weight: 700;
+}
+.proef-groepen { display: grid; gap: 1.5rem 3rem; margin: 1rem 0 0; }
+@media (min-width: 760px) { .proef-groepen { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .proef-groepen { grid-template-columns: 1fr 1fr 1fr; } }
+.proef-groepen h3 { color: var(--gloed); margin-bottom: .4rem; }
+.proef-groepen ul { list-style: none; margin: 0; padding: 0; color: #f2e9f0; }
+.proef-groepen li { padding: .28rem 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+
+/* Feestenpagina */
+.feest-intro { display: grid; gap: 2rem; margin-bottom: 2.5rem; align-items: center; }
+@media (min-width: 860px) { .feest-intro { grid-template-columns: 6fr 5fr; gap: 4rem; } }
+.feest-intro img { border-radius: 1.2rem; width: 100%; height: clamp(15rem, 32vw, 24rem); object-fit: cover; }
+.raster-kop { margin-bottom: 1rem; }
+.vinkjes { list-style: none; padding: 0; margin: 1rem 0 0; }
+.vinkjes li { position: relative; padding: .3rem 0 .3rem 1.8rem; }
+.vinkjes li::before { content: ""; position: absolute; left: .2rem; top: .75rem; width: .7rem; height: .4rem; border: solid var(--den); border-width: 0 0 3px 3px; transform: rotate(-45deg); }
+.pakket-raster { display: grid; gap: 1rem; }
+@media (min-width: 700px) { .pakket-raster { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .pakket-raster { grid-template-columns: 1fr 1fr 1fr; } }
+.pakket {
+  background: var(--papier); border: 1px solid #e6dae3; border-radius: 1.1rem; padding: 1.4rem 1.5rem 1.5rem;
+  display: flex; flex-direction: column; align-items: flex-start;
+}
+.kaart-licht .pakket { border-color: transparent; }
+.pakket h3 { color: var(--heide); margin-bottom: .5rem; }
+.pakket-prijs { margin: 0 0 1rem; color: var(--grijs); font-size: .95rem; line-height: 1.4; }
+.pakket-prijs strong { display: block; font-family: var(--kop); font-weight: 400; font-size: 1.9rem; color: var(--inkt); line-height: 1.15; }
+.pakket-prijs span { display: block; }
+.pakket details { width: 100%; margin-bottom: 1rem; border-top: 1px solid #e6dae3; }
+.pakket summary { cursor: pointer; font-weight: 600; padding: .7rem 0; color: var(--heide); list-style-position: inside; }
+.pakket-inhoud { display: grid; gap: .8rem; font-size: .95rem; }
+.pakket-inhoud h4 { margin: 0 0 .2rem; font-size: .95rem; color: var(--inkt); }
+.pakket-inhoud ul { margin: 0; padding-left: 1.1rem; color: var(--grijs); }
+.pakket-extra { font-size: .9rem; color: var(--grijs); background: var(--heide-licht); border-radius: .6rem; padding: .6rem .8rem; margin: .8rem 0 0; }
+.pakket .tekstlink { margin-top: auto; color: var(--heide); }
+.spelen .pakket { color: var(--inkt); border-color: transparent; }
+
+/* Aanvraagformulier */
+.aanvraag { display: grid; gap: 2rem; }
+@media (min-width: 860px) { .aanvraag { grid-template-columns: 5fr 7fr; gap: 4rem; } }
+.formulier { display: grid; gap: 1rem; background: var(--papier); border-radius: 1.2rem; padding: clamp(1.25rem, 3vw, 2rem); }
+.formulier label { display: grid; gap: .3rem; font-weight: 600; }
+.formulier input, .formulier select, .formulier textarea {
+  font: inherit; font-weight: 400; padding: .7rem .8rem; border: 1px solid #cdbcc9; border-radius: .6rem; background: #fff; color: var(--inkt); width: 100%;
+}
+.formulier input:focus, .formulier select:focus, .formulier textarea:focus { outline: 3px solid var(--gloed); outline-offset: 1px; border-color: var(--heide); }
+.formulier-rij { display: grid; gap: 1rem; }
+@media (min-width: 560px) { .formulier-rij { grid-template-columns: 1fr 1fr; } }
+.optioneel { font-weight: 400; color: var(--grijs); }
+.formulier-noot { font-size: .9rem; color: var(--grijs); margin: 0; }
+.formulier .knop { justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 600; }

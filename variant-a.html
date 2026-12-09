@@ -43,8 +43,7 @@
   "priceRange": "€€",
   "acceptsReservations": true,
   "hasMenu": [
-    {"@type": "Menu", "name": "Proeverijkaart", "url": "https://www.tantestoof.nl/proeverij/"},
-    {"@type": "Menu", "name": "Lunch- en borrelkaart", "url": "https://www.tantestoof.nl/menukaart/"}
+    {"@type": "Menu", "name": "Menukaart", "url": "https://www.tantestoof.nl/menukaart/"}
   ],
   "openingHoursSpecification": [
     {"@type": "OpeningHoursSpecification",
@@ -68,9 +67,9 @@
       <nav class="menu" id="hoofdmenu" aria-label="Hoofdmenu">
         <ul>
           <li><a href="#proeverij">Proeverij</a></li>
-          <li><a href="#lunch">Lunch &amp; borrel</a></li>
+          <li><a href="menukaart/">Menukaart</a></li>
           <li><a href="#spelen">Spelen</a></li>
-          <li><a href="#feesten">Feesten &amp; catering</a></li>
+          <li><a href="feesten-partijen/">Feesten &amp; catering</a></li>
           <li><a href="#bezoek">Contact</a></li>
         </ul>
         <a class="knop knop-gloed" href="reserveren/">Reserveren</a>
@@ -146,7 +145,7 @@
       <p>Drankjes zijn niet inbegrepen. Bestellen kan tot 21:30 op vrijdag en zaterdag en tot 20:30 op zondag; nagerechten tot een half uur later.</p>
       <div class="hero-knoppen">
         <a class="knop knop-gloed" href="reserveren/">Reserveer voor de proeverij</a>
-        <a class="knop knop-rand" href="proeverij/">Hele proeverijkaart</a>
+        <a class="knop knop-rand" href="menukaart/#proeverij">Hele proeverijkaart</a>
       </div>
     </div>
   </div>
@@ -210,7 +209,7 @@
         <li><span>Stoofplank voor 4 personen</span><span>29,95</span></li>
         <li><span>Bitterballen (10) met mosterd</span><span>8,50</span></li>
       </ul>
-      <a class="tekstlink" href="menukaart/">Bekijk de hele lunch- en borrelkaart</a>
+      <a class="tekstlink" href="menukaart/#lunch">Bekijk de hele lunch- en borrelkaart</a>
     </div>
   </div>
 </section>
@@ -235,7 +234,7 @@
         <div>
           <h3>Kinderfeestjes</h3>
           <p>Eten, spelen in de speeltuin en een feestje dat de ouders niet zelf hoeven op te ruimen.</p>
-          <a class="tekstlink" href="kinderfeestjes/">Kinderfeestje regelen</a>
+          <a class="tekstlink" href="feesten-partijen/#kinderfeestjes">Kinderfeestje regelen</a>
         </div>
       </article>
       <article class="feest-blok">
@@ -243,7 +242,7 @@
         <div>
           <h3>Catering</h3>
           <p>Buffetten, hapjes en barbecues bij jou thuis of op het werk. Vertel ons wat je zoekt, dan maken we een voorstel op maat.</p>
-          <a class="tekstlink" href="catering/">Catering aanvragen</a>
+          <a class="tekstlink" href="feesten-partijen/#catering">Catering aanvragen</a>
         </div>
       </article>
     </div>
@@ -304,7 +303,7 @@
   </div>
 </footer>
 
-<script src="js/nu.js" defer></script>
+<script src="js/nu.js?v=2" defer></script>
 <!-- Reserveringsmodule van Taurus (kassaleverancier): zet rechtsonder de knop "Reserveer".
      Zelfde code als op de oude site. Vragen over de module: Taurus, niet de website. -->
 <script id="TaurusWidget" bedrijf="ad6c1b6f3e5f450e90fda99279ffdf70" src="https://reserveereenvoudig.nl/widget.js" async></script>
