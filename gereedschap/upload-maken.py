@@ -12,7 +12,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 DOEL = SITE / "upload"
 
-MEE = ["index.html", "menukaart", "feesten-partijen", "css", "js", "fonts", "beeld/web"]
+MEE = ["index.html", "404.html", "menukaart", "feesten-partijen", "css", "js", "fonts", "beeld/web"]
 
 if DOEL.exists():
     shutil.rmtree(DOEL)
