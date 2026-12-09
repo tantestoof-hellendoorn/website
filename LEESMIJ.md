@@ -2,6 +2,8 @@
 
 Losse HTML-pagina's zonder database of plugins. Wordt gebouwd en onderhouden door Claude.
 
+Werk je aan de site? Lees eerst `CLAUDE.md` (afspraken en besluiten) en zet je wijziging in `WIJZIGINGEN.md` (logboek: wie vroeg wat).
+
 ## Mappen
 
 - `index.html`: homepage (drieluik: Restaurant, Spelen, Bar en feesten; gekozen door de eigenaar 8-12-2026)

@@ -1,0 +1,53 @@
+# CLAUDE.md – website Tante Stoof
+
+Dit bestand leest Claude (Claude Code) als eerste wanneer iemand van Tante Stoof aan de website werkt. Het is bedoeld voor iedereen in het team: de eigenaar, zijn plaatsvervanger en medewerkers. Zo weet elke Claude, op elke pc en onder elk account, wat er al besloten is.
+
+**Deze repository is openbaar.** Zet hier nooit wachtwoorden, sleutels, klant- of personeelsgegevens, privé-adressen of telefoonnummers van medewerkers in. Alleen wat ook op de website zelf mag staan.
+
+## Hoe je met de gebruiker praat
+
+- Antwoord altijd in het **Nederlands**.
+- De gebruikers zijn horecamensen, geen programmeurs. Leg vaktermen kort uit (bijvoorbeeld "pull request" of "branch") en houd het concreet.
+- Denk mee als webdeveloper én als horecaondernemer: wat levert het op voor gasten, reserveringen en omzet?
+- Berichten kunnen ingesproken zijn (spraakdicteren). Lees ze welwillend en vraag na als iets onduidelijk is.
+
+## Werkwijze (verplicht, zodat iedereen kan zien wat er gebeurd is)
+
+1. Lees eerst dit bestand, `LEESMIJ.md` (mappen, foto's, wat nog te doen is) en de laatste regels van `WIJZIGINGEN.md`.
+2. Haal de nieuwste versie op (`git pull` op `main`) en maak een **nieuwe branch** voor de wijziging. Werk nooit direct op `main`: `main` is de live site en is beveiligd.
+3. Voeg in dezelfde wijziging **één regel toe bovenaan `WIJZIGINGEN.md`**: datum, wie de opdracht gaf, de opdracht in de woorden van de opdrachtgever, en wat er veranderd is.
+4. Dien een **pull request** in. Zet in de beschrijving altijd:
+   - **Opdracht:** wie, wanneer, en de opdracht zo letterlijk mogelijk;
+   - **Wat is er veranderd:** in gewone taal, per pagina;
+   - **Nog open / te controleren:** wat de goedkeurder moet nakijken.
+5. Een goedkeurder (team `goedkeurders`, zie `.github/CODEOWNERS`) keurt goed op GitHub. Daarna zet GitHub Actions de site automatisch online (`.github/workflows/publiceren.yml`). Controleer na een paar minuten het testadres.
+6. Is iets besloten dat ook voor later geldt (bijvoorbeeld "geen webshop" of "alleen het raam Spelen beweegt")? Zet het dan ook onder **Besluiten** hieronder, met datum.
+
+Testadres: https://tantestoof.markdierink.workers.dev (Google blijft weg via een noindex-kop). Handmatig publiceren kan alleen vanaf de pc van de eigenaar en is alleen een noodroute.
+
+## Over de zaak (voor wie de site schrijft)
+
+- Restaurant Tante Stoof, Sanatoriumlaan 6, 7447 PK Hellendoorn. Telefoon 0548-681046, info@tantestoof.nl.
+- **Gasten:** 98% komt van buiten het vakantiepark. Richt je op dagjesmensen en gasten uit de regio, niet op parkgasten.
+- **Gezinnen** zijn een belangrijke doelgroep: er is een buitenspeeltuin en sinds 2026 ook een binnenspeeltuin (ook bij slecht weer).
+- **Proeverij** (grootste omzet): in het weekend vanaf 16:00 een onbeperkt proeverijconcept, elke 20 minuten een nieuwe ronde.
+- Lunch (op zondag 11:00-14:00), borrel (14:00-16:00), à la carte, buffetten, barbecues, feesten en catering.
+- Reserveren loopt via de **Taurus**-reserveerknop op de site; daarin boeken gasten ook de proeverij en kinderfeestjes.
+
+## Besluiten
+
+- **8-12-2026 – Statische site.** Losse HTML-pagina's, geen WordPress, database of plugins. Claude bouwt en onderhoudt; wijzigingen lopen via Claude en een pull request.
+- **8-12-2026 – Eisen:** snel op mobiel; kaarten als gewone tekst op de pagina (een PDF is nooit de enige versie); gestructureerde gegevens (schema.org Restaurant/Menu).
+- **8-12-2026 – Homepage:** het drieluik (Restaurant, Spelen, Bar en feesten). Alleen het raam Spelen beweegt; de huidige stijl en foto's blijven (een nieuwe huisstijl is afgewezen).
+- **8-12-2026 – Geen webshop meer** (werd nauwelijks gebruikt). Catering via een aanvraag; arrangementen staan als tekst op `/feesten-partijen/`.
+- **8-12-2026 – Foto's:** alleen echte foto's, geen AI-beelden. De barfoto's van Mike Rikken mogen op de eigen site.
+- **9-12-2026 – Kinderfeestjes** boeken via de Taurus-knop, niet via een aanvraagformulier.
+- **9-12-2026 – Hosting:** Cloudflare (Workers, statische bestanden). Code op GitHub in `tantestoof-hellendoorn/website`; elke wijziging op `main` gaat automatisch online.
+- **Vóór de livegang:** voor élk oud WordPress-adres een 301-doorverwijzing (lijst in `oude-site-inventaris.md`). Pas dan het domein omzetten en publiceren met `--live`.
+
+## Nog open (vraag ernaar voordat je hier iets aan bouwt)
+
+- Domein tantestoof.nl staat nog in het Cloudflare-account van ROCK Design: verhuizen is nog niet geregeld.
+- Pagina's die nog ontbreken: kerst, vacatures, privacy, contact, reserveren (zie `LEESMIJ.md`).
+- Wens voor kerst 2027: het kerstbuffet online laten boeken via een formulier op de site, waarvan de boekingen in de interne kerstcatering-app terechtkomen. Gasten mogen die app zelf niet zien. Nog niet ontworpen.
+- Social media: later, nog niet besproken.
