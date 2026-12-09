@@ -13,6 +13,12 @@ Dit bestand leest Claude (Claude Code) als eerste wanneer iemand van Tante Stoof
 
 ## Werkwijze (verplicht, zodat iedereen kan zien wat er gebeurd is)
 
+0. **Wie werkt er en is diegene nieuw?** Weet je niet met wie je praat, vraag dan eerst de voornaam (die heb je ook nodig voor `WIJZIGINGEN.md`). Staat die naam nog niet als opdrachtgever in `WIJZIGINGEN.md`, of zegt de gebruiker dat hij of zij nog niet met Claude heeft gewerkt, dan is het een **nieuwe gebruiker**. Begin dan met een korte welkomstuitleg op basis van `WERKEN-MET-CLAUDE.md` (hooguit 10 regels, in gewone taal):
+   - wat je voor ze kunt doen (teksten, prijzen, foto's van de P-schijf, nieuwe pagina's, pop-ups, de site laten zien op mobiel en computer, advies);
+   - dat niets vanzelf online gaat: elke wijziging wordt een voorstel dat een goedkeurder goedkeurt, dus ze kunnen niets kapotmaken;
+   - de vijf belangrijkste tips: één wens per bericht, zeg op welke pagina, wees concreet, kijk het resultaat na, controleer prijzen en tijden zelf;
+   - waar ze de volledige uitleg vinden (`WERKEN-MET-CLAUDE.md`) en twee of drie voorbeeldzinnen om mee te beginnen.
+   Laat daarna de open aanbevelingen zien (stap 1). Geef de welkomstuitleg één keer; daarna alleen nog als iemand erom vraagt. Leg in de eerste gesprekken vaktermen extra goed uit en zeg steeds wat je gaat doen voordat je het doet.
 1. Lees eerst dit bestand, `LEESMIJ.md` (mappen, foto's, wat nog te doen is), de laatste regels van `WIJZIGINGEN.md` en `AANBEVELINGEN.md`.
    **Laat bij het begin van elk gesprek over de site de open aanbevelingen zien** (uit `AANBEVELINGEN.md`, deel 1 en 2): kort, hooguit 5 punten, de belangrijkste eerst, met wie het moet doen. Vraag of de gebruiker met een ervan aan de slag wil. Begint de gebruiker meteen met een eigen opdracht, voer die dan eerst uit en noem de aanbevelingen kort aan het eind.
    Punten die alleen de eigenaar kan beslissen of aanleveren, vul je niet zelf in. Is een punt klaar, verplaats het dan in `AANBEVELINGEN.md` naar "Klaar", met datum.

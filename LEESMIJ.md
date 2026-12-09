@@ -2,7 +2,7 @@
 
 Losse HTML-pagina's zonder database of plugins. Wordt gebouwd en onderhouden door Claude.
 
-Werk je aan de site? Lees eerst `CLAUDE.md` (afspraken en besluiten) en zet je wijziging in `WIJZIGINGEN.md` (logboek: wie vroeg wat). Wat er nog moet gebeuren staat in `AANBEVELINGEN.md`; de foto's die nodig zijn in `SHOTLIJST.md`.
+Nog nooit met Claude gewerkt? Lees eerst `WERKEN-MET-CLAUDE.md`. Werk je aan de site? Lees eerst `CLAUDE.md` (afspraken en besluiten) en zet je wijziging in `WIJZIGINGEN.md` (logboek: wie vroeg wat). Wat er nog moet gebeuren staat in `AANBEVELINGEN.md`; de foto's die nodig zijn in `SHOTLIJST.md`.
 
 ## Mappen
 
