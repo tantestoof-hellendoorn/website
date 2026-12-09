@@ -2,3 +2,4 @@
 # Alleen de verkleinde webversies in beeld/web/ horen bij de website.
 beeld/*
 !beeld/web/
+upload/
