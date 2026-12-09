@@ -102,18 +102,23 @@
   var zondag = dag === "Sun";
   var u = function (h, m) { return h * 60 + (m || 0); };
 
+  // Keuken: ma t/m do tot 20:00, vr t/m zo tot 22:00 (bevestigd door de eigenaar, 9-12-2026)
+  var keukenDicht = weekend ? "22:00" : "20:00";
   var a, b;
-  if (t < u(10)) { a = "Nog even geduld"; b = "Vandaag zijn we open vanaf 10:00"; }
+  if (t < u(10)) { a = "Nog even geduld"; b = "Vandaag open van 10:00 tot 22:00, keuken tot " + keukenDicht; }
   else if (t >= u(22)) { a = "We zijn dicht"; b = "Morgen weer open vanaf 10:00"; }
-  else if (t < u(zondag ? 11 : 12)) { a = "We zijn open"; b = "De lunch begint om " + (zondag ? "11:00" : "12:00"); }
+  else if (t < u(zondag ? 11 : 12)) { a = "We zijn open"; b = "De lunch begint om " + (zondag ? "11:00" : "12:00") + ", keuken open tot " + keukenDicht; }
   else if (t < u(14)) { a = "Nu: lunch"; b = "Broodjes, salades en Flammkuchen tot 14:00"; }
-  else if (t < u(16)) { a = "Nu: borrel"; b = weekend ? "Om 16:00 begint de proeverij" : "Bitterballen, nacho's en de Stoofplank"; }
+  else if (t < u(16)) { a = "Nu: borrel"; b = weekend ? "Om 16:00 begint de proeverij" : "Bitterballen, nacho's en de Stoofplank. Keuken open tot 20:00"; }
   else if (weekend) { a = "Nu: proeverij"; b = "Onbeperkt proeven, € 49,50 per persoon. Reserveren aanbevolen"; }
-  else if (t < u(20)) { a = "We zijn open"; b = "Hoofdgerechten bestellen kan tot 20:00"; }
-  else { a = "We zijn open"; b = "Tot 22:00 voor een drankje"; }
+  else if (t < u(20)) { a = "We zijn open"; b = "De keuken is open tot 20:00"; }
+  else { a = "Keuken gesloten"; b = "De bar is nog open tot 22:00 voor een drankje"; }
 
   wanneer.textContent = a;
   wat.textContent = b;
+  // Tijdens de proeverij zegt de balk het al; dan de extra regel weglaten
+  var proef = document.querySelector("[data-nu-proef]");
+  if (proef && weekend && t >= u(16) && t < u(22)) proef.hidden = true;
 })();
 
 // 3. Oranje "Reserveer"-knoppen: de Taurus-module (blauwe knop rechtsonder) kan niet van buitenaf
@@ -172,4 +177,69 @@
     window.location.href = "mailto:info@tantestoof.nl?subject=" + encodeURIComponent(onderwerp) +
       "&body=" + encodeURIComponent(regels.join("\n"));
   });
+})();
+
+// 6. Mededeling van de zaak: op computer, laptop en tablet (vanaf 768 px breed) een pop-up,
+//    op mobiel een regel bovenaan de oranje balk (alleen op de homepage, daar staat die balk).
+//    Aanpassen: alleen het blok MELDING hieronder. Uitzetten: aan: false.
+(function () {
+  var MELDING = {
+    aan: true,
+    vanaf: "2026-12-09",   // eerste dag (JJJJ-MM-DD)
+    tot: "",               // laatste dag; leeg = geen einddatum
+    alleenTest: true,      // true = alleen op het testadres, nooit op tantestoof.nl
+    elkBezoek: true,       // true = bij elk bezoek; false = één keer per bezoeker
+    titel: "Hallo Julia en Joyce,",
+    tekst: "Veel plezier met het afbouwen, verbeteren en veranderen van de site. Ik zie het eindresultaat met vertrouwen tegemoet.",
+    afzender: "Groeten Mark",
+    knop: null             // bijv. { tekst: "Bekijk het kerstbuffet", link: "/kerst/" }
+  };
+
+  var m = MELDING;
+  if (!m.aan) return;
+  if (m.alleenTest && /(^|\.)tantestoof\.nl$/.test(location.hostname)) return;
+  var vandaag = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam" }).format(new Date()); // JJJJ-MM-DD
+  if ((m.vanaf && vandaag < m.vanaf) || (m.tot && vandaag > m.tot)) return;
+  if (m.knop && location.pathname.indexOf(m.knop.link) === 0) return; // niet op de pagina waar hij naar wijst
+  var sleutel = "melding:" + m.titel + m.vanaf;
+  try { if (!m.elkBezoek && localStorage.getItem(sleutel)) return; } catch (e) {}
+  function gezien() { try { if (!m.elkBezoek) localStorage.setItem(sleutel, "1"); } catch (e) {} }
+
+  if (!window.matchMedia("(min-width: 768px)").matches) {
+    // Mobiel: regel in de oranje balk
+    var balk = document.querySelector(".nu .wrap");
+    if (!balk) return;
+    var regel = document.createElement("p");
+    regel.className = "nu-melding";
+    regel.textContent = m.titel + " " + m.tekst + " " + m.afzender;
+    if (m.knop) {
+      var l = document.createElement("a"); l.href = m.knop.link; l.textContent = m.knop.tekst;
+      regel.appendChild(document.createTextNode(" ")); regel.appendChild(l);
+    }
+    balk.insertBefore(regel, balk.firstChild);
+    gezien();
+    return;
+  }
+
+  // Computer, laptop en tablet: pop-up na een paar seconden
+  var venster = document.createElement("dialog");
+  venster.className = "melding";
+  venster.setAttribute("aria-labelledby", "melding-titel");
+  var sluit = document.createElement("button");
+  sluit.type = "button"; sluit.className = "melding-sluit"; sluit.setAttribute("aria-label", "Sluiten"); sluit.textContent = "×";
+  var h = document.createElement("h2"); h.id = "melding-titel"; h.textContent = m.titel;
+  var p = document.createElement("p"); p.textContent = m.tekst;
+  var v = document.createElement("p"); v.className = "melding-afzender"; v.textContent = m.afzender;
+  venster.append(sluit, h, p, v);
+  if (m.knop) {
+    var k = document.createElement("a"); k.className = "knop knop-gloed"; k.href = m.knop.link; k.textContent = m.knop.tekst;
+    venster.appendChild(k);
+  }
+  document.body.appendChild(venster);
+  sluit.addEventListener("click", function () { venster.close(); });
+  venster.addEventListener("click", function (e) { if (e.target === venster) venster.close(); }); // klik naast het venster
+  venster.addEventListener("close", gezien);
+  setTimeout(function () {
+    if (typeof venster.showModal === "function") venster.showModal(); else venster.setAttribute("open", "");
+  }, 2500);
 })();

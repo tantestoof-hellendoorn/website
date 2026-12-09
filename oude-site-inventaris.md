@@ -13,8 +13,8 @@ Gebouwd door ROCK Design. Plugins die zichtbaar zijn: Rank Math SEO, WooCommerce
 | /menukaart/ | Restaurant > Menukaart | 5-7-2026 | /menukaart/ |
 | /bar/ | Restaurant > Bar | 27-6-2023 | /feesten-partijen/#in-de-bar |
 | /feesten-partijen/ | Restaurant > Feesten & Partijen | 5-7-2026 | /feesten-partijen/ |
-| /spelen-bij-tante-stoof/ | Restaurant > Spelen | 5-7-2026 | |
-| /proeverij/ | Proeverij | 10-10-2026 | /menukaart/#proeverij (of later een eigen pagina) |
+| /spelen-bij-tante-stoof/ | Restaurant > Spelen | 5-7-2026 | /spelen/ |
+| /proeverij/ | Proeverij | 10-10-2026 | /proeverij/ (zelfde adres) |
 | /kerst/ | Kerst | 14-10-2026 | |
 | /catering/ | Catering | 13-7-2022 | /feesten-partijen/#catering |
 | /buffetten/ | Catering > Buffetten | 14-7-2022 | /feesten-partijen/#buffetten |

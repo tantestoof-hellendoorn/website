@@ -20,7 +20,9 @@
 
 <link rel="stylesheet" href="css/site.css">
 
-<!-- Gestructureerde gegevens voor Google (schema.org). Openingstijden bevestigd door de eigenaar op 8-12-2026. -->
+<!-- Gestructureerde gegevens voor Google (schema.org). Openingstijden bevestigd door de eigenaar op 8-12-2026,
+     keukentijden op 9-12-2026 (ma t/m do tot 20:00, vr t/m zo tot 22:00). -->
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,6 +40,7 @@
     "addressLocality": "Hellendoorn",
     "addressCountry": "NL"
   },
+  "description": "Restaurant met binnen- en buitenspeeltuin in Hellendoorn. Lunch, borrel en in het weekend onbeperkt proeven. Keuken ma t/m do tot 20:00, vr t/m zo tot 22:00.",
   "servesCuisine": ["Nederlands", "Tapas", "Flammkuchen"],
   "priceRange": "€€",
   "acceptsReservations": true,
@@ -65,9 +68,9 @@
     <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofdmenu">Menu</button>
       <nav class="menu" id="hoofdmenu" aria-label="Hoofdmenu">
         <ul>
-          <li><a href="#proeverij">Proeverij</a></li>
+          <li><a href="proeverij/">Proeverij</a></li>
           <li><a href="menukaart/">Menukaart</a></li>
-          <li><a href="#spelen">Spelen</a></li>
+          <li><a href="spelen/">Spelen</a></li>
           <li><a href="feesten-partijen/">Feesten &amp; catering</a></li>
           <li><a href="#bezoek">Contact</a></li>
         </ul>
@@ -91,11 +94,12 @@
 
   <article class="luik luik-restaurant">
     <img src="beeld/web/tafels-sfeer-800.webp" srcset="beeld/web/tafels-sfeer-800.webp 800w, beeld/web/tafels-sfeer-1600.webp 1600w" sizes="(min-width: 760px) 40vw, 100vw" alt="" fetchpriority="high">
+    <span class="vervang-label">volle proeverijtafel van bovenaf, met gasten die proosten (staand formaat)</span>
     <div class="luik-tekst">
-      <h2><a class="luik-link" href="#proeverij">Restaurant</a></h2>
+      <h2><a class="luik-link" href="proeverij/">Restaurant</a></h2>
       <p>Lunch, borrel en in het weekend onbeperkt proeven</p>
       <ul class="luik-snel">
-        <li><a href="#proeverij">Proeverij</a></li>
+        <li><a href="proeverij/">Proeverij</a></li>
         <li><a href="menukaart/#lunch">Lunchkaart</a></li>
         <li><a href="reserveren/">Reserveren</a></li>
       </ul>
@@ -108,12 +112,13 @@
       <source src="beeld/web/speeltuin-clip.webm?v=2" type="video/webm">
       <source src="beeld/web/speeltuin-clip.mp4?v=2" type="video/mp4">
     </video>
+    <span class="vervang-label">nieuw filmpje: kinderen in actie in de binnenspeeltuin, liggend gefilmd, met toestemming van de ouders</span>
     <div class="luik-tekst">
-      <h2><a class="luik-link" href="#spelen">Spelen</a></h2>
+      <h2><a class="luik-link" href="spelen/">Spelen</a></h2>
       <p>Binnen- en buitenspeeltuin, ook als het regent</p>
       <ul class="luik-snel">
-        <li><a href="#spelen">Binnenspeeltuin</a></li>
-        <li><a href="#spelen">Buitenspeeltuin</a></li>
+        <li><a href="spelen/#binnen">Binnenspeeltuin</a></li>
+        <li><a href="spelen/#buiten">Buitenspeeltuin</a></li>
         <li><a href="feesten-partijen/#kinderfeestjes">Kinderfeestjes</a></li>
       </ul>
     </div>
@@ -137,8 +142,9 @@
 <aside class="nu" aria-live="polite">
   <div class="wrap">
     <span class="nu-wanneer" data-nu-wanneer>Elke dag open</span>
-    <span class="nu-wat" data-nu-wat>Van 10:00 tot 22:00, in het weekend vanaf 16:00 onbeperkt proeven</span>
-    <a href="tel:+31548681046">Bel 0548-681046</a>
+    <span class="nu-wat" data-nu-wat>Van 10:00 tot 22:00. Keuken ma t/m do tot 20:00, vr t/m zo tot 22:00</span>
+    <a href="tel:+31548681046">Bel <span class="nu-nummer">0548-681046</span><span class="nu-ons">ons</span></a>
+    <span class="nu-proef" data-nu-proef><strong>Onbeperkt proeven</strong> vr, za en zo vanaf 16:00 · €&nbsp;49,50&nbsp;p.p. · <a href="proeverij/">Zo werkt het</a></span>
   </div>
 </aside>
 
@@ -146,9 +152,9 @@
 <section class="sectie proeverij" id="proeverij">
   <div class="wrap proeverij-raster">
     <div class="collage">
-      <img src="beeld/web/tafels-sfeer-800.webp" srcset="beeld/web/tafels-sfeer-800.webp 800w, beeld/web/tafels-sfeer-1600.webp 1600w" sizes="(min-width: 860px) 25vw, 50vw" width="800" height="1200" loading="lazy" alt="Gedekte tafels met lampjes tussen de bomen">
-      <img src="beeld/web/haard-800.webp" sizes="(min-width: 860px) 20vw, 50vw" width="800" height="1200" loading="lazy" alt="Houtvuur in de haard">
-      <img src="beeld/web/tap-800.webp" sizes="(min-width: 860px) 20vw, 50vw" width="800" height="1200" loading="lazy" alt="De koperen biertap aan de bar">
+      <div class="vervang"><img src="beeld/web/tafels-sfeer-800.webp" srcset="beeld/web/tafels-sfeer-800.webp 800w, beeld/web/tafels-sfeer-1600.webp 1600w" sizes="(min-width: 860px) 25vw, 50vw" width="800" height="1200" loading="lazy" alt="Gedekte tafels met lampjes tussen de bomen"><span class="vervang-label">tafel vol proeverijgerechten van bovenaf, handen die pakken</span></div>
+      <div class="vervang"><img src="beeld/web/haard-800.webp" sizes="(min-width: 860px) 20vw, 50vw" width="800" height="1200" loading="lazy" alt="Houtvuur in de haard"><span class="vervang-label">crème brûlée die aan tafel wordt afgebrand</span></div>
+      <div class="vervang"><img src="beeld/web/tap-800.webp" sizes="(min-width: 860px) 20vw, 50vw" width="800" height="1200" loading="lazy" alt="De koperen biertap aan de bar"><span class="vervang-label">close-up rib-eye of scampi's pil pil</span></div>
     </div>
 
     <div>
@@ -177,7 +183,7 @@
       <p>Drankjes zijn niet inbegrepen. Bestellen kan tot 21:30 op vrijdag en zaterdag en tot 20:30 op zondag; nagerechten tot een half uur later.</p>
       <div class="hero-knoppen">
         <a class="knop knop-gloed" href="reserveren/">Reserveer voor de proeverij</a>
-        <a class="knop knop-rand" href="menukaart/#proeverij">Hele proeverijkaart</a>
+        <a class="knop knop-rand" href="proeverij/">Zo werkt de proeverij</a>
       </div>
     </div>
   </div>
@@ -192,6 +198,7 @@
     <div class="spelen-raster">
       <article class="speelplek">
         <img src="beeld/web/buitenspeeltuin-800.webp" srcset="beeld/web/buitenspeeltuin-800.webp 800w, beeld/web/buitenspeeltuin-1600.webp 1600w" sizes="(min-width: 760px) 34vw, 100vw" width="800" height="534" loading="lazy" alt="Het klimrek in de buitenspeeltuin, met het terras op de achtergrond">
+        <span class="vervang-label">ouders aan tafel op het terras, op de achtergrond spelende kinderen (onherkenbaar of met toestemming)</span>
         <div class="speelplek-tekst">
           <h3>Buitenspeeltuin</h3>
           <p>Klimmen en glijden in het zand, met het terras ernaast.</p>
@@ -209,8 +216,10 @@
           <source src="beeld/web/speeltuin-clip.webm?v=2" type="video/webm">
           <source src="beeld/web/speeltuin-clip.mp4?v=2" type="video/mp4">
         </video>
+        <span class="vervang-label">hetzelfde nieuwe speeltuinfilmpje als bovenaan (kinderen in actie)</span>
       </figure>
     </div>
+    <p class="meer-link"><a class="knop knop-rand" href="spelen/">Alles over spelen bij Tante Stoof</a></p>
   </div>
 </section>
 
@@ -219,9 +228,8 @@
   <div class="wrap lunch-raster">
     <div class="lunch-beeld">
       <img src="beeld/web/terras-800.webp" srcset="beeld/web/terras-800.webp 800w, beeld/web/terras-1600.webp 1600w" sizes="(min-width: 860px) 50vw, 100vw" width="800" height="534" loading="lazy" alt="Het overdekte terras met parasols">
-      <img src="beeld/web/tante-muur-800.webp" sizes="(min-width: 860px) 30vw, 60vw" width="800" height="1200" loading="lazy" alt="Ronde tafel bij de muurschildering van Tante Stoof">
-      <img src="beeld/web/ronde-tafel-800.webp" sizes="(min-width: 860px) 20vw, 40vw" width="800" height="1200" loading="lazy" alt="Gedekte ronde tafel met lampje">
-      <!-- Foto nodig: Flammkuchen of een broodje van de lunchkaart (echte foto, geen AI) -->
+      <div class="vervang"><img src="beeld/web/tante-muur-800.webp" sizes="(min-width: 860px) 30vw, 60vw" width="800" height="1200" loading="lazy" alt="Ronde tafel bij de muurschildering van Tante Stoof"><span class="vervang-label">Flammkuchen klassiek op de plank, net uit de oven</span></div>
+      <div class="vervang"><img src="beeld/web/ronde-tafel-800.webp" sizes="(min-width: 860px) 20vw, 40vw" width="800" height="1200" loading="lazy" alt="Gedekte ronde tafel met lampje"><span class="vervang-label">broodje molenaarsbrood met gerookte zalm</span></div>
     </div>
 
     <div>
@@ -263,6 +271,7 @@
       </article>
       <article class="feest-blok">
         <img src="beeld/web/glijbaan-800.webp" width="800" height="1066" loading="lazy" alt="De glijbaan in de binnenspeeltuin">
+        <span class="vervang-label">gedekte kinderfeesttafel met slingers en snacks (kinderen onherkenbaar of met toestemming)</span>
         <div>
           <h3>Kinderfeestjes</h3>
           <p>Eten, spelen in de speeltuin en een feestje dat de ouders niet zelf hoeven op te ruimen.</p>
@@ -270,7 +279,7 @@
         </div>
       </article>
       <article class="feest-blok">
-        <div class="plek" style="--plek-kleur:#1f3d33"><span>opgebouwd buffet of barbecue op locatie</span></div>
+        <div class="plek" style="--plek-kleur:#1f3d33"><span>opgebouwd cateringbuffet of barbecue op locatie</span></div>
         <div>
           <h3>Catering</h3>
           <p>Buffetten, hapjes en barbecues bij jou thuis of op het werk. Vertel ons wat je zoekt, dan maken we een voorstel op maat.</p>
@@ -278,6 +287,37 @@
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ============ WAT GASTEN ZEGGEN ============
+     Alleen echte reviews, letterlijk overgenomen (bijv. van Google), met voornaam + eerste letter achternaam.
+     Nooit zelf verzinnen of herschrijven. -->
+<section class="sectie reviews" id="reviews">
+  <div class="wrap">
+    <h2>Wat gasten zeggen</h2>
+    <ul class="review-raster">
+      <li><figure class="review"><span class="vervang-label">echte Google-review over de proeverij (letterlijk, met voornaam)</span><blockquote>…</blockquote><figcaption>Naam, via Google</figcaption></figure></li>
+      <li><figure class="review"><span class="vervang-label">echte Google-review van een gezin over de speeltuin</span><blockquote>…</blockquote><figcaption>Naam, via Google</figcaption></figure></li>
+      <li><figure class="review"><span class="vervang-label">echte Google-review over een feest, lunch of catering</span><blockquote>…</blockquote><figcaption>Naam, via Google</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM ============
+     Geen ingesloten feed (die is traag en zet cookies van Meta). Vier vaste foto's die naar Instagram linken. -->
+<section class="sectie insta" id="instagram">
+  <div class="wrap">
+    <h2>Volg ons op Instagram</h2>
+    <p class="sectie-intro">Nieuwe gerechten, de speeltuin en wat er deze week te doen is: <a class="tekstlink" href="https://www.instagram.com/tantestoof/" rel="noopener">@tantestoof</a></p>
+    <div class="insta-raster">
+      <span class="vervang-label">vier recente Instagram-foto's, het liefst gerechten en gasten</span>
+      <a href="https://www.instagram.com/tantestoof/" rel="noopener"><img src="beeld/web/interieur-bomen-800.webp" width="800" height="800" loading="lazy" alt="Het restaurant met bomen en lampjes"></a>
+      <a href="https://www.instagram.com/tantestoof/" rel="noopener"><img src="beeld/web/terras-800.webp" width="800" height="534" loading="lazy" alt="Het overdekte terras"></a>
+      <a href="https://www.instagram.com/tantestoof/" rel="noopener"><img src="beeld/web/glijbaan-800.webp" width="800" height="1066" loading="lazy" alt="De glijbaan in de binnenspeeltuin"></a>
+      <a href="https://www.instagram.com/tantestoof/" rel="noopener"><img src="beeld/web/bar-statafels-800.webp" width="800" height="534" loading="lazy" alt="Statafels en neonlicht in de bar"></a>
+    </div>
+    <a class="knop knop-gloed" href="https://www.instagram.com/tantestoof/" rel="noopener">Naar Instagram</a>
   </div>
 </section>
 
@@ -300,6 +340,7 @@
         <h3>Openingstijden</h3>
         <dl class="openingstijden">
           <dt>Ma – zo</dt><dd>10:00 – 22:00</dd>
+          <dt>Keuken</dt><dd>ma t/m do tot 20:00<br>vr t/m zo tot 22:00</dd>
         </dl>
       </div>
       <div>
@@ -335,7 +376,7 @@
   </div>
 </footer>
 
-<script src="js/nu.js?v=2" defer></script>
+<script src="js/nu.js?v=4" defer></script>
 <!-- Reserveringsmodule van Taurus (kassaleverancier): zet rechtsonder de knop "Reserveer".
      Zelfde code als op de oude site. Vragen over de module: Taurus, niet de website. -->
 <script id="TaurusWidget" bedrijf="ad6c1b6f3e5f450e90fda99279ffdf70" src="https://reserveereenvoudig.nl/widget.js" async></script>

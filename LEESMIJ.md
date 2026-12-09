@@ -6,10 +6,11 @@ Werk je aan de site? Lees eerst `CLAUDE.md` (afspraken en besluiten) en zet je w
 
 ## Mappen
 
+- `proeverij/`, `spelen/`: eigen pagina's voor de twee sterkste troeven (beter vindbaar in Google)
 - `index.html`: homepage (drieluik: Restaurant, Spelen, Bar en feesten; gekozen door de eigenaar 8-12-2026)
 - `variant-a.html`: eerdere versie met één grote foto, alleen ter vergelijking (noindex, niet publiceren)
 - `css/site.css`: alle opmaak (kleuren en lettertypen bovenaan als variabelen)
-- `js/nu.js`: menuknop, filmpjes laden als ze in beeld komen, en de balk "Nu bij Tante" (dag en tijd)
+- `js/nu.js`: mededeling/pop-up (deel 6: tekst, datums, aan/uit in het blok `MELDING`), menuknop, filmpjes laden als ze in beeld komen, en de balk "Nu bij Tante" (dag en tijd)
 - `fonts/`: lettertypen Young Serif en Instrument Sans (zelf gehost, geen Google-verbinding)
 - `beeld/`: **originelen** (foto's, filmpjes). Staan niet in git en gaan niet online. De centrale kopie voor het hele team staat op de gedeelde schijf: `P:\Restaurant\Website\Foto's originelen`. Nieuwe foto's eerst daar neerzetten, dan naar de eigen map `beeld/` kopiëren.
 - `beeld/web/`: verkleinde versies die de site echt gebruikt (WebP, 800 en 1600 px breed)
@@ -50,7 +51,8 @@ Nieuwe foto omzetten (in de map website):
 3. **Catering**: fotoplek "Foto nodig: opgebouwd buffet of barbecue op locatie".
 4. **Openingstijden**: bevestigd door de eigenaar (8-12-2026).
 5. **Reserveren**: de Taurus-widget (zwevende knop) staat op de pagina. De oranje knoppen laten de blauwe Taurus-knop oplichten met een tekstballon (js/nu.js deel 3); in die module boeken gasten ook de proeverij. Bij Taurus navragen of er een directe link is die het formulier meteen opent.
-6. **Subpagina's**: menukaart/ en feesten-partijen/ zijn klaar (9-12-2026). Nog niet: kerst, vacatures, privacy, contact, reserveren.
+6. **Subpagina's**: menukaart/, feesten-partijen/, proeverij/ en spelen/ zijn klaar (9-12-2026). Nog niet: kerst, vacatures, privacy, contact, reserveren.
+8. **Gele labels "Vervangen door"**: op elke foto die nog vervangen moet worden staat wat er moet komen (zoek in de code op `vervang-label`). Nieuwe foto erin, label weg. Ook de 3 reviews op de homepage zijn nog plekken.
 7. **Logo**: nog niet aangeleverd; nu staat de naam als tekst.
 
 ## Samenwerken en online zetten
