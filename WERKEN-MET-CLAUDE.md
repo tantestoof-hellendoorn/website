@@ -1,6 +1,6 @@
 # Werken met Claude aan de website
 
-Voor iedereen van Tante Stoof die nog niet eerder met Claude heeft gewerkt. Lees het één keer rustig door; het kost vijf minuten.
+Voor iedereen van Tante Stoof die nog niet eerder met Claude heeft gewerkt. Lees het één keer rustig door; het kost vijf minuten. Staat Claude nog niet op je pc? Begin dan met `OPSTARTEN.md`.
 
 ## Wat is Claude?
 
