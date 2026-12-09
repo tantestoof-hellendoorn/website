@@ -11,7 +11,7 @@ Werk je aan de site? Lees eerst `CLAUDE.md` (afspraken en besluiten) en zet je w
 - `css/site.css`: alle opmaak (kleuren en lettertypen bovenaan als variabelen)
 - `js/nu.js`: menuknop, filmpjes laden als ze in beeld komen, en de balk "Nu bij Tante" (dag en tijd)
 - `fonts/`: lettertypen Young Serif en Instrument Sans (zelf gehost, geen Google-verbinding)
-- `beeld/`: **originelen** van de eigenaar (foto's, filmpjes). Staan niet in git en gaan niet online.
+- `beeld/`: **originelen** (foto's, filmpjes). Staan niet in git en gaan niet online. De centrale kopie voor het hele team staat op de gedeelde schijf: `P:\Restaurant\Website\Foto's originelen`. Nieuwe foto's eerst daar neerzetten, dan naar de eigen map `beeld/` kopiëren.
 - `beeld/web/`: verkleinde versies die de site echt gebruikt (WebP, 800 en 1600 px breed)
 - `gereedschap/video-maken.ps1`: zet een eigen filmpje om naar een lichte webversie voor een raam van het drieluik
 
