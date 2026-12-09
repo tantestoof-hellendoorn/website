@@ -426,6 +426,7 @@ p { margin: 0 0 1em; max-width: 36rem; }
 .pakket-inhoud ul { margin: 0; padding-left: 1.1rem; color: var(--grijs); }
 .pakket-extra { font-size: .9rem; color: var(--grijs); background: var(--heide-licht); border-radius: .6rem; padding: .6rem .8rem; margin: .8rem 0 0; }
 .pakket .tekstlink { margin-top: auto; color: var(--heide); }
+.pakket .knop { margin-top: auto; }
 .spelen .pakket { color: var(--inkt); border-color: transparent; }
 
 /* Aanvraagformulier */
