@@ -13,7 +13,9 @@ Dit bestand leest Claude (Claude Code) als eerste wanneer iemand van Tante Stoof
 
 ## Werkwijze (verplicht, zodat iedereen kan zien wat er gebeurd is)
 
-1. Lees eerst dit bestand, `LEESMIJ.md` (mappen, foto's, wat nog te doen is) en de laatste regels van `WIJZIGINGEN.md`.
+1. Lees eerst dit bestand, `LEESMIJ.md` (mappen, foto's, wat nog te doen is), de laatste regels van `WIJZIGINGEN.md` en `AANBEVELINGEN.md`.
+   **Laat bij het begin van elk gesprek over de site de open aanbevelingen zien** (uit `AANBEVELINGEN.md`, deel 1 en 2): kort, hooguit 5 punten, de belangrijkste eerst, met wie het moet doen. Vraag of de gebruiker met een ervan aan de slag wil. Begint de gebruiker meteen met een eigen opdracht, voer die dan eerst uit en noem de aanbevelingen kort aan het eind.
+   Punten die alleen de eigenaar kan beslissen of aanleveren, vul je niet zelf in. Is een punt klaar, verplaats het dan in `AANBEVELINGEN.md` naar "Klaar", met datum.
 2. Haal de nieuwste versie op (`git pull` op `main`) en maak een **nieuwe branch** voor de wijziging. Werk nooit direct op `main`: `main` is de live site en is beveiligd.
 3. Voeg in dezelfde wijziging **één regel toe bovenaan `WIJZIGINGEN.md`**: datum, wie de opdracht gaf, de opdracht in de woorden van de opdrachtgever, en wat er veranderd is.
 4. Dien een **pull request** in. Zet in de beschrijving altijd:
