@@ -20,7 +20,11 @@ Dit bestand leest Claude (Claude Code) als eerste wanneer iemand van Tante Stoof
    - **Opdracht:** wie, wanneer, en de opdracht zo letterlijk mogelijk;
    - **Wat is er veranderd:** in gewone taal, per pagina;
    - **Nog open / te controleren:** wat de goedkeurder moet nakijken.
-5. Een goedkeurder (team `goedkeurders`, zie `.github/CODEOWNERS`) keurt goed op GitHub. Daarna zet GitHub Actions de site automatisch online (`.github/workflows/publiceren.yml`). Controleer na een paar minuten het testadres.
+5. Online zetten (samenvoegen met `main`):
+   - **Opdracht van de eigenaar zelf:** geen goedkeuring van een ander nodig. Zodra de eigenaar zegt dat het online mag ("zet online", "akkoord"), voegt Claude de pull request zelf samen met beheerdersrechten (`gh pr merge <nr> --squash --admin`). Nooit zonder dat uitdrukkelijke akkoord.
+   - **Opdracht van iemand anders:** een goedkeurder (team `goedkeurders`, zie `.github/CODEOWNERS`) keurt goed op GitHub. Claude voegt dan niet zelf samen.
+
+   Daarna zet GitHub Actions de site automatisch online (`.github/workflows/publiceren.yml`). Controleer na een paar minuten het testadres.
 6. Is iets besloten dat ook voor later geldt (bijvoorbeeld "geen webshop" of "alleen het raam Spelen beweegt")? Zet het dan ook onder **Besluiten** hieronder, met datum.
 
 Testadres: https://tantestoof.markdierink.workers.dev (Google blijft weg via een noindex-kop). Handmatig publiceren kan alleen vanaf de pc van de eigenaar en is alleen een noodroute.
