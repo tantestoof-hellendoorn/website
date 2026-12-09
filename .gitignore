@@ -3,3 +3,5 @@
 beeld/*
 !beeld/web/
 upload/
+node_modules/
+.wrangler/

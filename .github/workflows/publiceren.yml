@@ -1,0 +1,22 @@
+# Zet de site automatisch online zodra er iets op main komt (na een goedgekeurd voorstel).
+name: Website publiceren
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency: publiceren
+jobs:
+  publiceren:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Uploadmap maken (testsite, noindex)
+        run: python gereedschap/upload-maken.py
+      - name: Naar Cloudflare
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

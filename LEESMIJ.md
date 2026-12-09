@@ -21,7 +21,7 @@ Losse HTML-pagina's zonder database of plugins. Wordt gebouwd en onderhouden doo
 | Proeverij | Tante-Stoof-103 / -107 / -109 | tafels-sfeer, haard, tap |
 | Buitenspeeltuin | Tante-Stoof-260.jpg | buitenspeeltuin |
 | Binnenspeeltuin | Tante-Stoof-073.jpg | binnenspeeltuin |
-| Speeltuin-filmpje | Filmpje indoor speeltuin opening 9 mrt.mp4 (sec 13,5-21 en 27,8-34,5 aan elkaar, zonder geluid; stuk waar Joyce stilstaat bij de pannakooi eruit) | speeltuin-clip |
+| Speeltuin-filmpje | Filmpje indoor speeltuin opening 9 mrt.mp4 (sec 13,5-21 en 27,8-34,5 aan elkaar, zonder geluid; stilstaand stuk bij de pannakooi eruit) | speeltuin-clip |
 | Lunch en borrel | Tante-Stoof-216, 13-DSC02362, 7-DSC02346 | terras, tante-muur, ronde-tafel |
 | Feesten (beide varianten) | bar/…-0317.JPG (Mike Rikken, 2022) | bar-tap |
 | Drieluik "Bar en feesten" | bar/…-0313.JPG (Mike Rikken, 2022) | bar-feestzaal |
@@ -48,6 +48,12 @@ Nieuwe foto omzetten (in de map website):
 3. **Catering**: fotoplek "Foto nodig: opgebouwd buffet of barbecue op locatie".
 4. **Openingstijden**: bevestigd door de eigenaar (8-12-2026).
 5. **Reserveren**: de Taurus-widget (zwevende knop) staat op de pagina. De oranje knoppen laten de blauwe Taurus-knop oplichten met een tekstballon (js/nu.js deel 3); in die module boeken gasten ook de proeverij. Bij Taurus navragen of er een directe link is die het formulier meteen opent.
-6. **Subpagina's** (proeverij, menukaart, feesten, kinderfeestjes, catering, kerst, vacatures, privacy)
-   bestaan nog niet.
+6. **Subpagina's**: menukaart/ en feesten-partijen/ zijn klaar (9-12-2026). Nog niet: kerst, vacatures, privacy, contact, reserveren.
 7. **Logo**: nog niet aangeleverd; nu staat de naam als tekst.
+
+## Samenwerken en online zetten
+
+- De code staat op GitHub: **tantestoof-hellendoorn/website** (openbaar, want de site zelf is ook openbaar; geen wachtwoorden of sleutels in deze map zetten).
+- De branch `main` is de live versie. Medewerkers werken in een eigen branch en dienen een **pull request** in; de eigenaar of de vervanger keurt goed (zie `.github/CODEOWNERS`).
+- Na elke wijziging op `main` zet GitHub Actions de site automatisch online op Cloudflare (`.github/workflows/publiceren.yml`, met de sleutel als geheim `CLOUDFLARE_API_TOKEN`).
+- Testadres: https://tantestoof.markdierink.workers.dev (Google blijft weg via `_headers`). Bij live gaan: `upload-maken.py --live` in de workflow.
