@@ -161,6 +161,19 @@ p { margin: 0 0 1em; max-width: 36rem; }
 .nu-wanneer { font-family: var(--kop); font-size: 1.35rem; }
 .nu-wat { font-weight: 500; }
 .nu a { margin-left: auto; font-weight: 600; }
+.nu-proef { flex-basis: 100%; font-size: .95rem; }
+.nu-proef a { margin-left: 0; }
+.nu-ons { display: none; }
+/* Mobiel: de balk komt onderaan het eerste scherm in beeld; rechtsonder rust de blauwe Taurus-knop */
+@media (max-width: 759px) {
+  .nu .wrap { padding-top: .8rem; padding-bottom: 0; gap: .15rem .6rem; }
+  .nu-wanneer { font-size: 1.15rem; }
+  .nu-wat { font-size: .95rem; }
+  .nu-proef { font-size: .9rem; line-height: 1.4; }
+  /* Laatste regel: "Bel" links, de blauwe Taurus-knop rust er rechts naast */
+  .nu-nummer { display: none; } .nu-ons { display: inline; }
+  .nu a[href^="tel"] { order: 3; flex-basis: 100%; margin: 0; min-height: 3.9rem; display: flex; align-items: center; }
+}
 
 /* ---------- fotoplekken (tijdelijk) ---------- */
 /* Elke .plek is een plek voor een echte foto. Vervang <div class="plek"> door <img src="..." alt="..."> */
@@ -180,7 +193,22 @@ p { margin: 0 0 1em; max-width: 36rem; }
   font-size: .85rem; font-weight: 600; line-height: 1.35;
   background: rgba(0,0,0,.35); padding: .35rem .6rem; border-radius: .3rem; max-width: 20rem;
 }
-.plek span::before { content: "Foto nodig: "; color: #fff36b; }
+.plek span::before { content: "Vervangen door: "; color: #fff36b; }
+
+/* ---------- Foto's die vervangen moeten worden (tijdelijk, alleen op de testsite) ----------
+   <span class="vervang-label">wat er moet komen</span> in een blok met position: relative.
+   Staat een foto in een raster, zet hem dan in <div class="vervang">…</div>.
+   upload-maken.py --live weigert te publiceren zolang er nog een label op de site staat. */
+.vervang { position: relative; overflow: hidden; min-height: 0; }
+.vervang > img { width: 100%; height: 100%; object-fit: cover; }
+.feest-blok, .speelfilm { position: relative; }
+.vervang-label {
+  position: absolute; z-index: 4; left: .6rem; top: .6rem; max-width: calc(100% - 1.2rem);
+  font: 600 .8rem/1.35 var(--tekst); color: #fff; text-align: left;
+  background: rgba(20,10,20,.85); padding: .35rem .6rem; border-radius: .3rem; border-left: 4px solid #fff36b;
+  pointer-events: none;
+}
+.vervang-label::before { content: "Vervangen door: "; color: #fff36b; }
 
 /* ---------- secties ---------- */
 .sectie { padding: var(--ruimte) 0; }
@@ -316,7 +344,8 @@ p { margin: 0 0 1em; max-width: 36rem; }
 @media (prefers-reduced-motion: reduce) { .luik, .luik img { transition: none; } }
 
 @media (max-width: 759px) {
-  .drieluik { flex-direction: column; padding-top: 4.3rem; padding-bottom: 4.6rem; } /* onderaan plek voor de Taurus-knop */
+  /* Iets lager dan het scherm, zodat de oranje balk (open, keuken, proeverij) meteen in beeld is */
+  .drieluik { flex-direction: column; padding-top: 4.3rem; height: calc(100svh - 10.5rem); min-height: 26rem; }
   .luik h2 { font-size: 1.9rem; }
   .luik p { margin-bottom: 0; font-size: .95rem; padding-right: 2rem; }
   .luik-snel { display: none; }            /* op mobiel is het hele raam de knop */
@@ -443,3 +472,36 @@ p { margin: 0 0 1em; max-width: 36rem; }
 .optioneel { font-weight: 400; color: var(--grijs); }
 .formulier-noot { font-size: .9rem; color: var(--grijs); margin: 0; }
 .formulier .knop { justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+
+/* ---------- Wat gasten zeggen (reviews) ---------- */
+.reviews { background: var(--heide-licht); }
+.review-raster { display: grid; gap: 1rem; margin-top: 2rem; padding: 0; list-style: none; }
+@media (min-width: 860px) { .review-raster { grid-template-columns: 1fr 1fr 1fr; } }
+.review { position: relative; background: var(--papier); border-radius: 1.2rem; padding: 3.2rem 1.5rem 1.5rem; margin: 0; }
+.review blockquote { margin: 0 0 1rem; font-family: var(--kop); font-size: 1.25rem; line-height: 1.3; color: var(--heide); }
+.review figcaption { color: var(--grijs); font-size: .95rem; }
+
+/* ---------- Instagram (vaste foto's met een link, geen ingesloten feed: sneller en geen cookies) ---------- */
+.insta { background: var(--heide-diep); color: #fff; }
+.insta .sectie-intro { color: #e5d6e2; }
+.insta-raster { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem; margin: 2rem 0 1.5rem; }
+@media (min-width: 760px) { .insta-raster { grid-template-columns: repeat(4, 1fr); } }
+.insta-raster a { display: block; border-radius: .8rem; overflow: hidden; aspect-ratio: 1; }
+.insta-raster img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.insta-raster a:hover img { transform: scale(1.05); }
+@media (prefers-reduced-motion: reduce) { .insta-raster img { transition: none; } }
+
+/* ---------- Stappen (proeverij: zo werkt het) ---------- */
+.stappen { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1.2rem; counter-reset: stap; }
+@media (min-width: 760px) { .stappen { grid-template-columns: repeat(3, 1fr); } }
+.stappen li { counter-increment: stap; border-top: 2px solid var(--gloed); padding-top: .8rem; }
+.stappen li::before { content: counter(stap); display: block; font-family: var(--kop); font-size: 2rem; color: var(--gloed); line-height: 1; margin-bottom: .4rem; }
+.stappen h3 { margin-bottom: .3rem; }
+.stappen p { margin: 0; }
+.proeverij .stappen p { color: #e5d6e2; }
+.spelen .stappen p { color: #cfe0d8; }
+.tekst-raster { display: grid; gap: 2rem; }
+@media (min-width: 860px) { .tekst-raster { grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; } }
+.meer-link { margin-top: 1.5rem; }
+.feest-intro .vervang { border-radius: 1.2rem; }
+.tekst-raster .speelfilm video { max-height: 30rem; }

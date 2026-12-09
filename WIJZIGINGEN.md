@@ -6,6 +6,7 @@ Vorm: **datum – wie** · opdracht (in de eigen woorden) → wat er veranderd i
 
 ## December 2026
 
+- **9-12-2026 – Mark** · "Graag alle punten behalve de Google-score gelijk aanpakken. Keuken sluit ma t/m do om 20:00, in het weekend om 22:00. Zet in elke foto die vervangen moet worden de tekst 'vervangen door'" → nieuwe pagina's `/proeverij/` en `/spelen/` (ook in het menu); op de homepage een oranje balk in het eerste scherm (open/keuken/proeverij-prijs), blokken "Wat gasten zeggen" (plek voor 3 echte reviews) en Instagram; keukentijden op de site, in de balk en in de gegevens voor Google; gele labels "Vervangen door: …" op alle foto's die vervangen moeten worden (de echte site kan pas live als ze weg zijn).
 - **9-12-2026 – Mark** · "In welke map zetten [collega's] de foto's? Deze staan nu op mijn pc" → alle originelen (134 bestanden, 495 MB) gekopieerd naar `P:\Restaurant\Website\Foto's originelen`; afspraak vastgelegd in `CLAUDE.md` en `LEESMIJ.md`.
 - **9-12-2026 – Mark** · "Hoe kunnen [collega's] zien wat ik allemaal heb gedaan of wat voor opdrachten ik allemaal heb gegeven?" → `CLAUDE.md` (afspraken en besluiten voor elke Claude die aan de site werkt) en dit logboek toegevoegd. Afspraak: wijzigingen van de eigenaar gaan online op zijn eigen akkoord, zonder tweede goedkeurder; die van anderen moet een goedkeurder goedkeuren.
 - **9-12-2026 – Mark** · Samenwerken via GitHub → site staat op GitHub; elke goedgekeurde wijziging gaat automatisch online op het testadres; team `goedkeurders` moet voorstellen goedkeuren. Eigen 404-pagina.

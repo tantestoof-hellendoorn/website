@@ -102,18 +102,23 @@
   var zondag = dag === "Sun";
   var u = function (h, m) { return h * 60 + (m || 0); };
 
+  // Keuken: ma t/m do tot 20:00, vr t/m zo tot 22:00 (bevestigd door de eigenaar, 9-12-2026)
+  var keukenDicht = weekend ? "22:00" : "20:00";
   var a, b;
-  if (t < u(10)) { a = "Nog even geduld"; b = "Vandaag zijn we open vanaf 10:00"; }
+  if (t < u(10)) { a = "Nog even geduld"; b = "Vandaag open van 10:00 tot 22:00, keuken tot " + keukenDicht; }
   else if (t >= u(22)) { a = "We zijn dicht"; b = "Morgen weer open vanaf 10:00"; }
-  else if (t < u(zondag ? 11 : 12)) { a = "We zijn open"; b = "De lunch begint om " + (zondag ? "11:00" : "12:00"); }
+  else if (t < u(zondag ? 11 : 12)) { a = "We zijn open"; b = "De lunch begint om " + (zondag ? "11:00" : "12:00") + ", keuken open tot " + keukenDicht; }
   else if (t < u(14)) { a = "Nu: lunch"; b = "Broodjes, salades en Flammkuchen tot 14:00"; }
-  else if (t < u(16)) { a = "Nu: borrel"; b = weekend ? "Om 16:00 begint de proeverij" : "Bitterballen, nacho's en de Stoofplank"; }
+  else if (t < u(16)) { a = "Nu: borrel"; b = weekend ? "Om 16:00 begint de proeverij" : "Bitterballen, nacho's en de Stoofplank. Keuken open tot 20:00"; }
   else if (weekend) { a = "Nu: proeverij"; b = "Onbeperkt proeven, € 49,50 per persoon. Reserveren aanbevolen"; }
-  else if (t < u(20)) { a = "We zijn open"; b = "Hoofdgerechten bestellen kan tot 20:00"; }
-  else { a = "We zijn open"; b = "Tot 22:00 voor een drankje"; }
+  else if (t < u(20)) { a = "We zijn open"; b = "De keuken is open tot 20:00"; }
+  else { a = "Keuken gesloten"; b = "De bar is nog open tot 22:00 voor een drankje"; }
 
   wanneer.textContent = a;
   wat.textContent = b;
+  // Tijdens de proeverij zegt de balk het al; dan de extra regel weglaten
+  var proef = document.querySelector("[data-nu-proef]");
+  if (proef && weekend && t >= u(16) && t < u(22)) proef.hidden = true;
 })();
 
 // 3. Oranje "Reserveer"-knoppen: de Taurus-module (blauwe knop rechtsonder) kan niet van buitenaf

@@ -48,11 +48,14 @@ Testadres: https://tantestoof.markdierink.workers.dev (Google blijft weg via een
 - **9-12-2026 – Originele foto's** staan centraal op de P-schijf: `P:\Restaurant\Website\Foto's originelen` (niet op GitHub: te groot en de repository is openbaar). Nieuwe foto's komen daar ook. Niet via WhatsApp sturen, dat maakt ze te klein. Op GitHub alleen de webversies in `beeld/web/`.
 - **9-12-2026 – Kinderfeestjes** boeken via de Taurus-knop, niet via een aanvraagformulier.
 - **9-12-2026 – Hosting:** Cloudflare (Workers, statische bestanden). Code op GitHub in `tantestoof-hellendoorn/website`; elke wijziging op `main` gaat automatisch online.
+- **9-12-2026 – Keukentijden:** keuken ma t/m do tot 20:00, vr t/m zo tot 22:00 (zaak open 10:00-22:00). Overal gelijk houden: site, `js/nu.js`, schema en Google-bedrijfsprofiel.
+- **9-12-2026 – Foto's die nog vervangen moeten worden** krijgen een geel label `vervang-label` ("Vervangen door: …"). `upload-maken.py --live` weigert te publiceren zolang er nog een label staat.
+- **9-12-2026 – Reviews:** alleen echte reviews, letterlijk overgenomen met voornaam. Nooit zelf verzinnen of herschrijven. Instagram als vaste foto's met een link, geen ingesloten feed (traag en cookies van Meta).
 - **Vóór de livegang:** voor élk oud WordPress-adres een 301-doorverwijzing (lijst in `oude-site-inventaris.md`). Pas dan het domein omzetten en publiceren met `--live`.
 
 ## Nog open (vraag ernaar voordat je hier iets aan bouwt)
 
 - Domein tantestoof.nl staat nog in het Cloudflare-account van ROCK Design: verhuizen is nog niet geregeld.
-- Pagina's die nog ontbreken: kerst, vacatures, privacy, contact, reserveren (zie `LEESMIJ.md`).
+- Pagina's die nog ontbreken: kerst, vacatures, privacy, contact, reserveren (zie `LEESMIJ.md`). Proeverij en spelen zijn klaar (9-12-2026).
 - Wens voor kerst 2027: het kerstbuffet online laten boeken via een formulier op de site, waarvan de boekingen in de interne kerstcatering-app terechtkomen. Gasten mogen die app zelf niet zien. Nog niet ontworpen.
 - Social media: later, nog niet besproken.

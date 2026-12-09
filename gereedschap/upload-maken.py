@@ -12,7 +12,15 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 DOEL = SITE / "upload"
 
-MEE = ["index.html", "404.html", "menukaart", "feesten-partijen", "css", "js", "fonts", "beeld/web"]
+MEE = ["index.html", "404.html", "menukaart", "feesten-partijen", "proeverij", "spelen", "css", "js", "fonts", "beeld/web"]
+
+# Echte site: niet publiceren zolang er nog labels "Vervangen door" (tijdelijke fotoplekken) op staan.
+if "--live" in sys.argv:
+    over = [str(f.relative_to(SITE)) for naam in MEE if (SITE / naam).exists()
+            for f in ([SITE / naam] if (SITE / naam).is_file() else (SITE / naam).rglob("*.html"))
+            if f.suffix == ".html" and "vervang-label" in f.read_text(encoding="utf-8")]
+    if over:
+        sys.exit("Gestopt: nog labels 'Vervangen door' in " + ", ".join(over) + ". Eerst de foto's vervangen.")
 
 if DOEL.exists():
     shutil.rmtree(DOEL)
