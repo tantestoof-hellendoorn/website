@@ -10,7 +10,7 @@ Werk je aan de site? Lees eerst `CLAUDE.md` (afspraken en besluiten) en zet je w
 - `index.html`: homepage (drieluik: Restaurant, Spelen, Bar en feesten; gekozen door de eigenaar 8-12-2026)
 - `variant-a.html`: eerdere versie met één grote foto, alleen ter vergelijking (noindex, niet publiceren)
 - `css/site.css`: alle opmaak (kleuren en lettertypen bovenaan als variabelen)
-- `js/nu.js`: menuknop, filmpjes laden als ze in beeld komen, en de balk "Nu bij Tante" (dag en tijd)
+- `js/nu.js`: mededeling/pop-up (deel 6: tekst, datums, aan/uit in het blok `MELDING`), menuknop, filmpjes laden als ze in beeld komen, en de balk "Nu bij Tante" (dag en tijd)
 - `fonts/`: lettertypen Young Serif en Instrument Sans (zelf gehost, geen Google-verbinding)
 - `beeld/`: **originelen** (foto's, filmpjes). Staan niet in git en gaan niet online. De centrale kopie voor het hele team staat op de gedeelde schijf: `P:\Restaurant\Website\Foto's originelen`. Nieuwe foto's eerst daar neerzetten, dan naar de eigen map `beeld/` kopiëren.
 - `beeld/web/`: verkleinde versies die de site echt gebruikt (WebP, 800 en 1600 px breed)

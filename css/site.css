@@ -505,3 +505,25 @@ p { margin: 0 0 1em; max-width: 36rem; }
 .meer-link { margin-top: 1.5rem; }
 .feest-intro .vervang { border-radius: 1.2rem; }
 .tekst-raster .speelfilm video { max-height: 30rem; }
+
+/* ---------- Mededeling (js/nu.js deel 6): pop-up op grotere schermen, regel in de balk op mobiel ---------- */
+.melding {
+  width: min(30rem, calc(100% - 2rem)); padding: 2.2rem 2rem 1.8rem; border: 0; border-radius: 1.2rem;
+  background: var(--papier); color: var(--inkt); box-shadow: 0 20px 60px rgba(0,0,0,.35);
+  border-top: 6px solid var(--gloed);
+}
+.melding::backdrop { background: rgba(44,20,41,.6); }
+.melding h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); color: var(--heide); padding-right: 2rem; }
+.melding p { font-size: 1.1rem; }
+.melding-afzender { font-family: var(--kop); color: var(--heide); margin-bottom: 0; }
+.melding .knop { margin-top: 1.2rem; }
+.melding-sluit {
+  position: absolute; top: .8rem; right: .8rem; width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  border: 0; background: var(--heide-licht); color: var(--heide); font-size: 1.6rem; line-height: 1; cursor: pointer;
+}
+.melding-sluit:hover { background: var(--gloed); color: var(--heide-diep); }
+@media (prefers-reduced-motion: no-preference) {
+  .melding[open] { animation: melding-in .3s ease; }
+  @keyframes melding-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+}
+.nu-melding { flex-basis: 100%; margin: 0 0 .4rem; padding-bottom: .5rem; border-bottom: 1px solid rgba(44,20,41,.25); font-size: .92rem; line-height: 1.4; max-width: none; }

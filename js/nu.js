@@ -178,3 +178,68 @@
       "&body=" + encodeURIComponent(regels.join("\n"));
   });
 })();
+
+// 6. Mededeling van de zaak: op computer, laptop en tablet (vanaf 768 px breed) een pop-up,
+//    op mobiel een regel bovenaan de oranje balk (alleen op de homepage, daar staat die balk).
+//    Aanpassen: alleen het blok MELDING hieronder. Uitzetten: aan: false.
+(function () {
+  var MELDING = {
+    aan: true,
+    vanaf: "2026-12-09",   // eerste dag (JJJJ-MM-DD)
+    tot: "",               // laatste dag; leeg = geen einddatum
+    alleenTest: true,      // true = alleen op het testadres, nooit op tantestoof.nl
+    elkBezoek: true,       // true = bij elk bezoek; false = één keer per bezoeker
+    titel: "Hallo Julia en Joyce,",
+    tekst: "Veel plezier met het afbouwen, verbeteren en veranderen van de site. Ik zie het eindresultaat met vertrouwen tegemoet.",
+    afzender: "Groeten Mark",
+    knop: null             // bijv. { tekst: "Bekijk het kerstbuffet", link: "/kerst/" }
+  };
+
+  var m = MELDING;
+  if (!m.aan) return;
+  if (m.alleenTest && /(^|\.)tantestoof\.nl$/.test(location.hostname)) return;
+  var vandaag = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam" }).format(new Date()); // JJJJ-MM-DD
+  if ((m.vanaf && vandaag < m.vanaf) || (m.tot && vandaag > m.tot)) return;
+  if (m.knop && location.pathname.indexOf(m.knop.link) === 0) return; // niet op de pagina waar hij naar wijst
+  var sleutel = "melding:" + m.titel + m.vanaf;
+  try { if (!m.elkBezoek && localStorage.getItem(sleutel)) return; } catch (e) {}
+  function gezien() { try { if (!m.elkBezoek) localStorage.setItem(sleutel, "1"); } catch (e) {} }
+
+  if (!window.matchMedia("(min-width: 768px)").matches) {
+    // Mobiel: regel in de oranje balk
+    var balk = document.querySelector(".nu .wrap");
+    if (!balk) return;
+    var regel = document.createElement("p");
+    regel.className = "nu-melding";
+    regel.textContent = m.titel + " " + m.tekst + " " + m.afzender;
+    if (m.knop) {
+      var l = document.createElement("a"); l.href = m.knop.link; l.textContent = m.knop.tekst;
+      regel.appendChild(document.createTextNode(" ")); regel.appendChild(l);
+    }
+    balk.insertBefore(regel, balk.firstChild);
+    gezien();
+    return;
+  }
+
+  // Computer, laptop en tablet: pop-up na een paar seconden
+  var venster = document.createElement("dialog");
+  venster.className = "melding";
+  venster.setAttribute("aria-labelledby", "melding-titel");
+  var sluit = document.createElement("button");
+  sluit.type = "button"; sluit.className = "melding-sluit"; sluit.setAttribute("aria-label", "Sluiten"); sluit.textContent = "×";
+  var h = document.createElement("h2"); h.id = "melding-titel"; h.textContent = m.titel;
+  var p = document.createElement("p"); p.textContent = m.tekst;
+  var v = document.createElement("p"); v.className = "melding-afzender"; v.textContent = m.afzender;
+  venster.append(sluit, h, p, v);
+  if (m.knop) {
+    var k = document.createElement("a"); k.className = "knop knop-gloed"; k.href = m.knop.link; k.textContent = m.knop.tekst;
+    venster.appendChild(k);
+  }
+  document.body.appendChild(venster);
+  sluit.addEventListener("click", function () { venster.close(); });
+  venster.addEventListener("click", function (e) { if (e.target === venster) venster.close(); }); // klik naast het venster
+  venster.addEventListener("close", gezien);
+  setTimeout(function () {
+    if (typeof venster.showModal === "function") venster.showModal(); else venster.setAttribute("open", "");
+  }, 2500);
+})();
