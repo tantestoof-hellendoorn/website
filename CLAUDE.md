@@ -45,6 +45,7 @@ Testadres: https://tantestoof.markdierink.workers.dev (Google blijft weg via een
 - **8-12-2026 – Homepage:** het drieluik (Restaurant, Spelen, Bar en feesten). Alleen het raam Spelen beweegt; de huidige stijl en foto's blijven (een nieuwe huisstijl is afgewezen).
 - **8-12-2026 – Geen webshop meer** (werd nauwelijks gebruikt). Catering via een aanvraag; arrangementen staan als tekst op `/feesten-partijen/`.
 - **8-12-2026 – Foto's:** alleen echte foto's, geen AI-beelden. De barfoto's van Mike Rikken mogen op de eigen site.
+- **9-12-2026 – Originele foto's** staan centraal op de P-schijf: `P:\Restaurant\Website\Foto's originelen` (niet op GitHub: te groot en de repository is openbaar). Nieuwe foto's komen daar ook. Niet via WhatsApp sturen, dat maakt ze te klein. Op GitHub alleen de webversies in `beeld/web/`.
 - **9-12-2026 – Kinderfeestjes** boeken via de Taurus-knop, niet via een aanvraagformulier.
 - **9-12-2026 – Hosting:** Cloudflare (Workers, statische bestanden). Code op GitHub in `tantestoof-hellendoorn/website`; elke wijziging op `main` gaat automatisch online.
 - **Vóór de livegang:** voor élk oud WordPress-adres een 301-doorverwijzing (lijst in `oude-site-inventaris.md`). Pas dan het domein omzetten en publiceren met `--live`.
