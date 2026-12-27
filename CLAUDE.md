@@ -60,6 +60,7 @@ Testadres: https://tantestoof.markdierink.workers.dev (Google blijft weg via een
 - **9-12-2026 – Foto's die nog vervangen moeten worden** krijgen een geel label `vervang-label` ("Vervangen door: …"). `upload-maken.py --live` weigert te publiceren zolang er nog een label staat.
 - **9-12-2026 – Reviews:** alleen echte reviews, letterlijk overgenomen met voornaam. Nooit zelf verzinnen of herschrijven. Instagram als vaste foto's met een link, geen ingesloten feed (traag en cookies van Meta).
 - **27-12-2026 – Kerst bestellen** (`/kerst/`, `js/kerst.js`, `css/kerst.css`): tijden, prijzen en regels komen van het loket van de kerstapp (aparte server, code niet in deze repository). Zet dus nooit prijzen of tijden in de pagina zelf. Nu gekoppeld aan de proefversie; vóór de livegang het adres `LOKET` in `js/kerst.js` omzetten naar de echte versie. Gasten betalen niet online.
+- **27-12-2026 – Kerst in het menu** alleen van 1 oktober t/m 26 december (`data-seizoen` op de menuregel, code in `js/nu.js`, blok 0a). Op de testwebsite altijd zichtbaar. De link onderaan de pagina blijft het hele jaar.
 - **Vóór de livegang:** voor élk oud WordPress-adres een 301-doorverwijzing (lijst in `oude-site-inventaris.md`). Pas dan het domein omzetten en publiceren met `--live`.
 
 ## Nog open (vraag ernaar voordat je hier iets aan bouwt)
