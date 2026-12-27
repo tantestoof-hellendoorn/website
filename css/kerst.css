@@ -1,0 +1,85 @@
+/* Kerst bestellen: alleen op /kerst/ */
+.k-kop { padding: 6.5rem 0 2rem; }
+.k-kop h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); }
+.k-kop .wrap { display: grid; gap: 1.5rem 3rem; align-items: center; }
+.k-kop img { width: 100%; height: clamp(9rem, 28vw, 19rem); object-fit: cover; object-position: 50% 68%; border-radius: 1.1rem; }
+@media (min-width: 860px) { .k-kop .wrap { grid-template-columns: 6fr 4fr; } }
+@media (max-width: 859px) { .k-kop img { order: -1; } }
+.k-kop .nakijken { margin-top: 1.2rem; }
+.k-sectie { padding-top: clamp(2rem, 5vw, 3.5rem); }
+[hidden] { display: none !important; }
+.k-form { display: grid; gap: clamp(2.5rem, 6vw, 4rem); max-width: 60rem; }
+.k-form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; scroll-margin-top: 6rem; }
+.k-form legend { font-family: var(--kop); font-size: clamp(1.6rem, 3.6vw, 2.2rem); line-height: 1.1; color: var(--heide); padding: 0; margin-bottom: 1rem; }
+.k-form h3 { margin: 1.6rem 0 .7rem; font-size: 1.25rem; }
+.k-klein { font-size: .95rem; color: var(--grijs); margin: .6rem 0 0; }
+.k-form input[type=radio]:focus-visible + span, .k-menu:has(input:focus-visible) { outline: 3px solid var(--gloed); outline-offset: 2px; }
+.k-fout { color: #a3141f; font-weight: 600; margin: .5rem 0 0; }
+.k-fout:empty, .k-melding:empty { display: none; }
+
+.k-menus { display: grid; gap: 1rem; }
+@media (min-width: 800px) { .k-menus { grid-template-columns: repeat(3, 1fr); align-items: start; } }
+.k-menu { border: 2px solid #dccbd8; border-radius: 1.1rem; background: #fff; }
+.k-menu:has(input:checked) { border-color: var(--heide); background: var(--heide-licht); }
+.k-menu label { display: grid; gap: .45rem; padding: 1.2rem 1.25rem .9rem; cursor: pointer; }
+.k-menu input { position: absolute; opacity: 0; }
+.k-menu-naam { font-family: var(--kop); font-size: 1.5rem; line-height: 1.1; }
+.k-menu-naam::before { content: ""; display: inline-block; width: .95rem; height: .95rem; margin-right: .55rem; border: 2px solid var(--heide); border-radius: 50%; vertical-align: .05em; }
+.k-menu:has(input:checked) .k-menu-naam::before { background: var(--heide); box-shadow: inset 0 0 0 3px var(--heide-licht); }
+.k-prijs { font-weight: 700; color: var(--heide); font-variant-numeric: tabular-nums; }
+.k-menu .k-klein { margin: 0; }
+.k-menu summary { cursor: pointer; padding: .7rem 1.25rem 1rem; font-weight: 600; color: var(--heide); text-decoration: underline; text-underline-offset: .2em; }
+.k-gerechten { padding: 0 1.25rem 1.2rem; font-size: .95rem; }
+.k-gerechten h4 { margin: .8rem 0 .2rem; font-size: 1rem; }
+.k-gerechten ul { margin: 0; padding-left: 1.1rem; }
+
+.k-teller { display: inline-flex; align-items: center; border: 2px solid #cdbcc9; border-radius: 999px; background: #fff; }
+.k-teller button { width: 2.75rem; height: 2.75rem; border: 0; background: none; font: 600 1.4rem/1 var(--tekst); color: var(--heide); cursor: pointer; border-radius: 50%; }
+.k-teller button:hover { background: var(--heide-licht); }
+.k-teller input { width: 2.6rem; border: 0; background: none; text-align: center; font: 600 1.1rem var(--tekst); color: var(--inkt); appearance: textfield; -moz-appearance: textfield; padding: .4rem 0; }
+.k-teller input::-webkit-inner-spin-button { display: none; }
+.k-groot button { width: 3.4rem; height: 3.4rem; font-size: 1.8rem; }
+.k-groot input { font-size: 1.6rem; width: 3.6rem; }
+
+.k-dagen { display: grid; gap: .7rem; }
+@media (min-width: 620px) { .k-dagen { grid-template-columns: repeat(3, 1fr); } }
+.k-dagen label, .k-tijden label { position: relative; cursor: pointer; }
+.k-dagen input, .k-tijden input { position: absolute; opacity: 0; }
+.k-dagen label > span { display: block; border: 2px solid #dccbd8; border-radius: .9rem; padding: .8rem 1rem; background: #fff; }
+.k-dagen small { display: block; color: var(--grijs); font-size: .9rem; }
+.k-dagen input:checked + span, .k-tijden input:checked + span { background: var(--heide); border-color: var(--heide); color: #fff; }
+.k-dagen input:checked + span small { color: #e5d6e2; }
+.k-dagen .k-uit { cursor: not-allowed; } .k-dagen .k-uit > span { background: #f1ecef; color: #75696f; }
+.k-tijden { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.9rem, 1fr)); gap: .5rem; }
+.k-tijden label > span { display: block; text-align: center; border: 2px solid #dccbd8; border-radius: .6rem; padding: .55rem .2rem; font-weight: 600; background: #fff; font-variant-numeric: tabular-nums; }
+.k-tijden input:disabled + span { background: #f1ecef; color: #75696f; text-decoration: line-through; border-color: transparent; cursor: not-allowed; }
+
+.k-rijen { border-top: 1px solid #dccbd8; margin-top: 1rem; }
+.k-rij { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid #dccbd8; font-weight: 600; min-height: 4rem; }
+.k-rij small { display: block; font-weight: 400; color: var(--grijs); font-size: .92rem; }
+.k-rij input[type=checkbox] { width: 1.7rem; height: 1.7rem; accent-color: var(--heide); margin-right: .6rem; }
+.k-veld { display: grid; gap: .3rem; font-weight: 600; margin-top: 1rem; }
+.k-veld input, .k-veld textarea { font: inherit; font-weight: 400; padding: .7rem .8rem; border: 1px solid #a996a5; border-radius: .6rem; background: #fff; color: var(--inkt); width: 100%; }
+.k-veld [aria-invalid] { border: 2px solid #a3141f; }
+.k-twee { display: grid; gap: 0 1rem; } @media (min-width: 560px) { .k-twee { grid-template-columns: 1fr 1fr; } }
+.k-form .formulier-noot { margin-top: 1rem; }
+.k-weg { position: absolute; left: -9999px; }
+
+.k-balk { position: sticky; bottom: .7rem; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: var(--heide-diep); color: #fff; border-radius: 1.1rem; padding: .8rem 1rem .8rem 1.3rem; box-shadow: 0 6px 24px rgba(44,20,41,.3); }
+.k-balk strong { display: block; font-family: var(--kop); font-weight: 400; font-size: 1.5rem; line-height: 1.1; }
+.k-balk span { font-size: .92rem; color: #e5d6e2; }
+.k-balk button { border: 0; font: inherit; font-weight: 600; cursor: pointer; flex: none; }
+.k-balk button:disabled { opacity: .7; }
+@media (max-width: 520px) { .k-balk { padding: .6rem .7rem .6rem 1rem; } .k-balk .knop { padding: .75em 1em; } .k-balk span { font-size: .82rem; display: block; line-height: 1.3; } .k-balk strong { font-size: 1.25rem; } }
+.k-form > .k-melding, .k-form > .k-klein { margin: -1.5rem 0 0; }
+.k-melding { background: #fbe4e4; color: #7d0f18; font-weight: 600; border-radius: .6rem; padding: .8rem 1rem; max-width: none; }
+
+.k-klaar { max-width: 44rem; outline: 0; }
+.k-klaar h2 { color: var(--heide); overflow-wrap: anywhere; }
+.k-klaar dl { margin: 1.5rem 0 2rem; border-top: 1px solid #dccbd8; }
+.k-klaar dl > div { display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid #dccbd8; }
+.k-klaar dt { color: var(--grijs); } .k-klaar dd { margin: 0; overflow-wrap: anywhere; white-space: pre-line; font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) { .k-klaar dl > div { grid-template-columns: 7.5rem 1fr; } }
+.k-knoppen { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.5rem; }
+.k-knoppen button { font: inherit; font-weight: 600; cursor: pointer; }
+@media print { .kop, .voet, .pagina-kop, .k-knoppen, #mededeling { display: none !important; } .k-sectie { padding: 0; } }

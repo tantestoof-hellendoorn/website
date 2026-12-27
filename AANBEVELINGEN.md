@@ -12,7 +12,7 @@ Per punt: **wie** het moet doen. "Eigenaar" = alleen Mark kan beslissen of aanle
 | **Drie echte reviews**: proeverij, een gezin over de speeltuin, en een feest of de lunch | Gasten vertrouwen andere gasten meer dan de zaak zelf. Alleen echte reviews, letterlijk overgenomen met voornaam, nooit verzonnen. | Team zoekt ze op Google op, Claude zet ze erop |
 | **Informatie over de speeltuin**: voor welke leeftijd, hoe de toegang werkt zonder kindergerecht, sokken verplicht, tot hoe laat open | Ouders willen dit weten voordat ze komen; nu staat er een gele notitie op /spelen/ | Eigenaar |
 | **Prijzen en gerechten controleren** op /menukaart/ en /feesten-partijen/ | Overgenomen van de oude site; de kaarten waren van juni 2026 en sommige arrangementen nog van 2022 | Team (keuken en bediening), eigenaar keurt goed |
-| **Ontbrekende pagina's**: contact, reserveren, vacatures, privacy, kerst | De links in de voet (werken bij, kerst, privacy) geven nu "pagina niet gevonden", net als de knop Reserveren als de Taurus-module niet laadt. Privacy is wettelijk nodig zodra er een formulier op de site staat. | Claude bouwt, eigenaar levert de inhoud (bijv. vacatures, kerstaanbod) |
+| **Ontbrekende pagina's**: contact, reserveren, vacatures, privacy | De links in de voet (werken bij, privacy) geven nu "pagina niet gevonden", net als de knop Reserveren als de Taurus-module niet laadt. Privacy is wettelijk nodig zodra er een formulier op de site staat. | Claude bouwt, eigenaar levert de inhoud (bijv. vacatures, kerstaanbod) |
 | **301-doorverwijzingen** voor alle oude WordPress-adressen (lijst in `oude-site-inventaris.md`) | Anders raakt Tante Stoof zijn plek in Google kwijt en komen gasten op een foutpagina | Claude, als laatste stap vóór de livegang |
 | **Domein tantestoof.nl verhuizen** van het Cloudflare-account van ROCK Design naar dat van Tante Stoof | Zonder het domein kan de nieuwe site niet op tantestoof.nl komen | Eigenaar neemt contact op met ROCK Design (Claude kan het bericht opstellen) |
 
@@ -30,7 +30,7 @@ Per punt: **wie** het moet doen. "Eigenaar" = alleen Mark kan beslissen of aanle
 
 - **Social-mediacampagne**: de foto's en korte filmpjes van de shoot zijn daar de basis voor. Opzet, kanalen en doel zijn nog niet besproken.
 - **Zondagbrunch** op de site zodra die op de lunchkaart staat.
-- **Kerst 2027**: het kerstbuffet online laten boeken via een formulier op de site, met de boekingen in de interne kerstcatering-app.
+- **Kerst 2027**: het kerstbuffet online laten boeken via een formulier op de site, met de boekingen in de interne kerstcatering-app. Testversie staat op `/kerst/` (27-12-2026). Nog nodig: foto's van het buffet, definitieve gerechten, bevestiging per e-mail en een privacypagina.
 
 ## Bewust (nog) niet gedaan
 
