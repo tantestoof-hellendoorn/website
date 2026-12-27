@@ -12,7 +12,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 DOEL = SITE / "upload"
 
-MEE = ["index.html", "404.html", "menukaart", "feesten-partijen", "proeverij", "spelen", "css", "js", "fonts", "beeld/web"]
+MEE = ["index.html", "404.html", "menukaart", "feesten-partijen", "proeverij", "spelen", "kerst", "css", "js", "fonts", "beeld/web"]
 
 # Echte site: niet publiceren zolang er nog labels "Vervangen door" (tijdelijke fotoplekken) op staan.
 if "--live" in sys.argv:

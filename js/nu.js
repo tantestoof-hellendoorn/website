@@ -196,7 +196,7 @@
   };
 
   var m = MELDING;
-  if (!m.aan) return;
+  if (!m.aan || document.body.hasAttribute("data-zonder-mededeling")) return; // o.a. niet op de bestelpagina voor kerst
   if (m.alleenTest && /(^|\.)tantestoof\.nl$/.test(location.hostname)) return;
   var vandaag = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam" }).format(new Date()); // JJJJ-MM-DD
   if ((m.vanaf && vandaag < m.vanaf) || (m.tot && vandaag > m.tot)) return;
