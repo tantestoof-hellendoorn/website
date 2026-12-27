@@ -17,6 +17,16 @@
   });
 })();
 
+// 0a. Menuregels voor een seizoen: data-seizoen="MM-DD MM-DD" (eerste en laatste dag). Buiten tantestoof.nl (testsite) altijd zichtbaar.
+(function () {
+  var dag = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam" }).format(new Date()).slice(5); // MM-DD
+  var test = !/(^|\.)tantestoof\.nl$/.test(location.hostname);
+  document.querySelectorAll("[data-seizoen]").forEach(function (li) {
+    var s = li.getAttribute("data-seizoen").split(" ");
+    li.hidden = !test && (dag < s[0] || dag > s[1]);
+  });
+})();
+
 // 0b. Vaste menubalk: paars na het scrollen; op mobiel weg bij omlaag, terug bij omhoog scrollen
 (function () {
   var kop = document.querySelector(".kop");

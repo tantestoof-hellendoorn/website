@@ -6,7 +6,9 @@ Vorm: **datum – wie** · opdracht (in de eigen woorden) → wat er veranderd i
 
 ## December 2026
 
-- **27-12-2026 – Mark** · "Ik zie hem niet" (de kerstpagina, vanaf de voorpagina) → "Kerst" staat nu in het menu bovenaan op alle pagina's. Buiten het kerstseizoen weghalen.
+- **27-12-2026 – Mark** · "Hierna laat ik Joyce dit verder oppakken" → overdracht voor Joyce bovenaan `AANBEVELINGEN.md`.
+- **27-12-2026 – Mark** · "Ja doe maar" (Kerst alleen in het seizoen in het menu) → op tantestoof.nl staat Kerst straks vanzelf van 1 oktober t/m 26 december in het menu bovenaan; onderaan de pagina blijft de link het hele jaar staan. Op de testwebsite is Kerst altijd zichtbaar.
+- **27-12-2026 – Mark** · "Ik zie hem niet" (de kerstpagina, vanaf de voorpagina) → "Kerst" staat nu in het menu bovenaan op alle pagina's.
 - **27-12-2026 – Mark** · "Kan je nu op de testwebsite ook de app zetten? Ik bedoel wat de gast volgend jaar ook gaat zien" → nieuwe pagina `/kerst/`: kerstbuffet, brunch of gourmet bestellen met vrije ophaaltijden, diëten, extra's en de prijs. Gekoppeld aan de proefversie van de kerstapp, dus bestellingen zijn niet echt (staat er duidelijk bij). Gerechten van de kaart van 2026, prijzen van 2027. De pop-up voor Julia en Joyce verschijnt niet op deze pagina.
 - **9-12-2026 – Mark** · "Julia en Joyce hebben nog nooit eerder in Claude gewerkt. Kan je dit in het md-file meenemen en zodra ze beginnen een korte uitleg geven over wat je kunt en hoe ze tot het beste resultaat kunnen komen?" → handleiding `WERKEN-MET-CLAUDE.md`; in `CLAUDE.md` staat nu dat Claude nieuwe gebruikers bij hun eerste gesprek een korte welkomstuitleg geeft.
 - **9-12-2026 – Mark** · "Maak een shotlijstje. Kan je ook een overzicht maken van al je aanbevelingen die Joyce en Julia automatisch te zien krijgen zodra ze met de site bezig gaan?" → `SHOTLIJST.md` (12 foto's en 3 filmpjes voor de fotograaf) en `AANBEVELINGEN.md` (alle open punten, wie wat doet); in `CLAUDE.md` staat nu dat Claude die punten aan het begin van elk gesprek over de site laat zien.
