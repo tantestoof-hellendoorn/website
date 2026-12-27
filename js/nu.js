@@ -21,7 +21,7 @@
 (function () {
   var kop = document.querySelector(".kop");
   if (!kop) return;
-  var mobiel = window.matchMedia("(max-width: 960px)");
+  var mobiel = window.matchMedia("(max-width: 1080px)");
   var vorige = window.scrollY, bezig = false;
   function bijwerken() {
     var y = window.scrollY;

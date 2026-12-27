@@ -104,7 +104,7 @@ p { margin: 0 0 1em; max-width: 36rem; }
 .menu-knop { display: none; }
 
 /* Mobiel: menu achter een knop (alleen als JavaScript werkt; anders staat het menu gewoon open) */
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .js .menu-knop {
     display: block; cursor: pointer; background: transparent; color: inherit; font: inherit;
     padding: .55em 1.1em; border: 2px solid #fff; border-radius: 999px; font-weight: 600;
@@ -117,7 +117,7 @@ p { margin: 0 0 1em; max-width: 36rem; }
   .menu ul { flex-direction: column; gap: .2rem; margin-bottom: 1rem; }
   .menu ul a { display: block; padding: .55rem 0; font-size: 1.15rem; }
 }
-@media (max-width: 960px) { html:not(.js) .menu { position: static; } }
+@media (max-width: 1080px) { html:not(.js) .menu { position: static; } }
 
 /* ---------- hero met video ---------- */
 .hero {
